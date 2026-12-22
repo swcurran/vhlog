@@ -1,0 +1,589 @@
+
+    <!DOCTYPE html>
+    <html lang="en" class="wa-theme-default">
+      <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <meta name="color-scheme" content="light dark">
+        
+
+        <title>whois-vh -- Verifiable History for /whois (Example Extension)</title>
+
+        
+
+        <script>(function(){"use strict";(function(){const r="spec-up-color-scheme",e=document.documentElement,o=window.matchMedia?window.matchMedia("(prefers-color-scheme: dark)"):null;let t="auto";try{const a=window.localStorage.getItem(r);(a==="light"||a==="dark"||a==="auto")&&(t=a)}catch{}const c=t==="auto"?o&&o.matches?"dark":"light":t;e.classList.remove("wa-light","wa-dark"),e.classList.add(c==="dark"?"wa-dark":"wa-light"),e.dataset.theme=c,e.dataset.themePreference=t,e.style.colorScheme=c})()})();</script><link href="assets/compiled/head.css" rel="stylesheet"/><script src="assets/compiled/head.js"></script>
+      </head>
+      <body features="source">
+        <svg id="svg" version="1.1" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="svg-github" viewBox="0 0 20 20">
+    <path fill="currentColor" d="M10 0.247c-5.522 0-10 4.477-10 10 0 4.418 2.865 8.167 6.839 9.489 0.5 0.093 0.683-0.217 0.683-0.481 0-0.238-0.009-1.026-0.014-1.862-2.782 0.605-3.369-1.18-3.369-1.18-0.455-1.156-1.11-1.463-1.11-1.463-0.907-0.621 0.069-0.608 0.069-0.608 1.004 0.071 1.533 1.031 1.533 1.031 0.892 1.529 2.339 1.087 2.91 0.831 0.090-0.646 0.349-1.087 0.635-1.337-2.221-0.253-4.556-1.11-4.556-4.942 0-1.092 0.391-1.984 1.030-2.684-0.104-0.252-0.446-1.269 0.097-2.646 0 0 0.84-0.269 2.751 1.025 0.798-0.222 1.653-0.333 2.503-0.337 0.85 0.004 1.706 0.115 2.505 0.337 1.909-1.294 2.747-1.025 2.747-1.025 0.544 1.378 0.202 2.395 0.098 2.646 0.641 0.7 1.029 1.592 1.029 2.684 0 3.841-2.339 4.687-4.566 4.934 0.359 0.31 0.678 0.919 0.678 1.852 0 1.338-0.012 2.415-0.012 2.744 0 0.266 0.18 0.578 0.687 0.48 3.971-1.324 6.833-5.071 6.833-9.488 0-5.523-4.477-10-10-10z"></path>
+  </symbol>
+  <symbol id="spec-up-icon-github" viewBox="0 0 20 20">
+    <path fill="currentColor" d="M10 0.247c-5.522 0-10 4.477-10 10 0 4.418 2.865 8.167 6.839 9.489 0.5 0.093 0.683-0.217 0.683-0.481 0-0.238-0.009-1.026-0.014-1.862-2.782 0.605-3.369-1.18-3.369-1.18-0.455-1.156-1.11-1.463-1.11-1.463-0.907-0.621 0.069-0.608 0.069-0.608 1.004 0.071 1.533 1.031 1.533 1.031 0.892 1.529 2.339 1.087 2.91 0.831 0.090-0.646 0.349-1.087 0.635-1.337-2.221-0.253-4.556-1.11-4.556-4.942 0-1.092 0.391-1.984 1.030-2.684-0.104-0.252-0.446-1.269 0.097-2.646 0 0 0.84-0.269 2.751 1.025 0.798-0.222 1.653-0.333 2.503-0.337 0.85 0.004 1.706 0.115 2.505 0.337 1.909-1.294 2.747-1.025 2.747-1.025 0.544 1.378 0.202 2.395 0.098 2.646 0.641 0.7 1.029 1.592 1.029 2.684 0 3.841-2.339 4.687-4.566 4.934 0.359 0.31 0.678 0.919 0.678 1.852 0 1.338-0.012 2.415-0.012 2.744 0 0.266 0.18 0.578 0.687 0.48 3.971-1.324 6.833-5.071 6.833-9.488 0-5.523-4.477-10-10-10z"></path>
+  </symbol>
+  <symbol id="svg-nested-list" viewBox="0 0 37 32">
+    <path d="M0 2.286c0-1.262 1.023-2.286 2.286-2.286s2.286 1.023 2.286 2.286c0 1.262-1.023 2.286-2.286 2.286s-2.286-1.023-2.286-2.286zM9.143 0h27.429v4.571h-27.429zM9.143 11.429c0-1.262 1.023-2.286 2.286-2.286s2.286 1.023 2.286 2.286c0 1.262-1.023 2.286-2.286 2.286s-2.286-1.023-2.286-2.286zM18.286 9.143h18.286v4.571h-18.286zM9.143 29.714c0-1.262 1.023-2.286 2.286-2.286s2.286 1.023 2.286 2.286c0 1.262-1.023 2.286-2.286 2.286s-2.286-1.023-2.286-2.286zM18.286 27.429h18.286v4.571h-18.286zM18.286 20.571c0-1.262 1.023-2.286 2.286-2.286s2.286 1.023 2.286 2.286c0 1.262-1.023 2.286-2.286 2.286s-2.286-1.023-2.286-2.286zM27.429 18.286h9.143v4.571h-9.143z"></path>
+  </symbol>
+  <symbol id="spec-up-icon-bars" viewBox="0 0 24 24">
+    <rect x="3" y="5" width="18" height="2" rx="1" fill="currentColor"></rect>
+    <rect x="3" y="11" width="18" height="2" rx="1" fill="currentColor"></rect>
+    <rect x="3" y="17" width="18" height="2" rx="1" fill="currentColor"></rect>
+  </symbol>
+  <symbol id="spec-up-icon-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></circle>
+    <path d="M16 16l4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+  </symbol>
+  <symbol id="spec-up-icon-sun" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"></circle>
+    <path d="M12 2.5v2.5M12 19v2.5M4.5 12H2m20 0h-2.5M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M18.4 5.6l-1.8 1.8M7.4 16.6l-1.8 1.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+  </symbol>
+  <symbol id="spec-up-icon-moon" viewBox="0 0 24 24">
+    <path d="M19.5 14.25A8.25 8.25 0 0 1 9.75 4.5a8.27 8.27 0 0 0 4.5 15.18 8.2 8.2 0 0 0 5.25-1.88z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
+  </symbol>
+  <symbol id="spec-up-icon-circle-info" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"></circle>
+    <circle cx="12" cy="8" r="1.25" fill="currentColor"></circle>
+    <path d="M12 11v5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+  </symbol>
+  <symbol id="spec-up-icon-circle-exclamation" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"></circle>
+    <path d="M12 7v6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+    <circle cx="12" cy="17" r="1.25" fill="currentColor"></circle>
+  </symbol>
+  <symbol id="spec-up-icon-triangle-exclamation" viewBox="0 0 24 24">
+    <path d="M12 3.5l9 16a1 1 0 0 1-.87 1.5H3.87A1 1 0 0 1 3 19.5l9-16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
+    <path d="M12 9v5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+    <circle cx="12" cy="17.25" r="1.1" fill="currentColor"></circle>
+  </symbol>
+  <symbol id="spec-up-icon-circle-check" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"></circle>
+    <path d="M8 12.5l2.5 2.5 5.5-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+  </symbol>
+</svg>
+
+
+        <wa-page class="spec-up-shell" mobile-breakpoint="1080" disable-navigation-toggle>
+
+          <header slot="header" id="app_header">
+            <div class="spec-up-brand">
+              <wa-button data-toggle-nav size="small" appearance="plain" variant="neutral" class="spec-up-nav-toggle" aria-label="Open table of contents">
+                <wa-icon library="spec-up" name="bars"></wa-icon>
+              </wa-button>
+              <span class="spec-up-brand-mark spec-up-brand-mark--placeholder" aria-hidden="true">SU</span>
+              <div class="spec-up-brand-copy">
+                <strong>whois-vh -- Verifiable History for /whois (Example Extension)</strong>
+              </div>
+            </div>
+            
+      <div class="spec-up-header-actions">
+        <wa-dropdown id="spec_up_theme_selector" class="spec-up-theme-selector color-scheme-selector" size="small" placement="bottom-start">
+          <wa-button
+            slot="trigger"
+            id="color-scheme-selector-trigger"
+            class="spec-up-theme-selector__trigger"
+            appearance="plain"
+            aria-label="Color theme"
+            variant="neutral"
+            size="small"
+          >
+            <wa-icon library="spec-up" name="sun" class="icon-embiggen only-light" aria-hidden="true"></wa-icon>
+            <wa-icon library="spec-up" name="moon" class="icon-embiggen only-dark" aria-hidden="true"></wa-icon>
+          </wa-button>
+          <wa-dropdown-item value="light">
+            <wa-icon library="spec-up" slot="icon" name="sun" class="icon-embiggen" aria-hidden="true"></wa-icon>
+            Light
+          </wa-dropdown-item>
+          <wa-dropdown-item value="dark">
+            <wa-icon library="spec-up" slot="icon" name="moon" class="icon-embiggen" aria-hidden="true"></wa-icon>
+            Dark
+          </wa-dropdown-item>
+          <wa-divider></wa-divider>
+          <wa-dropdown-item value="auto">
+            <wa-icon library="spec-up" slot="icon" name="sun" class="only-light icon-embiggen" aria-hidden="true"></wa-icon>
+            <wa-icon library="spec-up" slot="icon" name="moon" class="only-dark icon-embiggen" aria-hidden="true"></wa-icon>
+            System
+          </wa-dropdown-item>
+        </wa-dropdown>
+        
+        <wa-button class="spec-up-issues-trigger" size="small" appearance="outlined" variant="neutral" data-drawer="open repo_issues_drawer">
+          <wa-icon library="spec-up" name="github"></wa-icon>
+          Issues
+        </wa-button>
+    
+      </div>
+  
+          </header>
+
+          <div slot="navigation-header" class="spec-up-navigation-title">
+            <strong>whois-vh -- Verifiable History for /whois (Example Extension)</strong>
+          </div>
+
+          <nav id="toc" slot="navigation" aria-label="Table of contents">
+            <ul class="toc"><li><a href="#abstract">Abstract</a></li><li><a href="#whois-vh-specification">whois-vh Specification</a><ul><li><a href="#conformance">Conformance</a></li><li><a href="#overview">Overview</a></li><li><a href="#relationship-to-vh-log">Relationship to VH Log</a></li><li><a href="#the-log-identifier">The Log Identifier</a></li><li><a href="#the-whois-presentation">The Whois Presentation</a></li><li><a href="#the-whoisvh-service">The `WhoisVH` Service</a></li><li><a href="#reading-a-whois-log">Reading a Whois Log</a><ul><li><a href="#the-whois-did-url-path">The `/whois` DID URL Path</a></li><li><a href="#deactivation">Deactivation</a></li></ul></li><li><a href="#following-issuers">Following Issuers</a></li><li><a href="#using-whois-vh-with-vh-log-features">Using whois-vh with VH Log Features</a></li></ul></li><li><a href="#security-and-privacy-considerations">Security and Privacy Considerations</a></li><li><a href="#definitions">Definitions</a></li><li><a href="#references">References</a></li><li><a href="#whois-vh-example-changelog">whois-vh Example Changelog</a></li></ul>
+          </nav>
+
+          <main class="spec-up-main">
+            <article id="content">
+              <h1 id="whois-vh-a-verifiable-history-for-whoisbrv01-example-extension"><span class="spec-up-heading-text">whois-vh: A Verifiable History for <code>/whois</code><br>v0.1 / Example Extension</span><a class="toc-anchor" href="#whois-vh-a-verifiable-history-for-whoisbrv01-example-extension">§</a></h1>
+<p><strong>Specification Status:</strong> Example <a class="term-reference" href="#term:extension">extension</a> of <a path-0=".." path-1="next" path-2="" href="../../next/">VH Log</a>. Not a
+normative specification.</p>
+<p><strong>Specification Version:</strong> v0.1 (see <a href="#whois-vh-example-changelog">Changelog</a>)</p>
+<p><strong>Source of Latest Draft:</strong>
+<a path-0="github.com" path-1="decentralized-identity" path-2="vhlog" path-3="tree" path-4="main" path-5="examples" path-6="whois-vh" href="https://github.com/decentralized-identity/vhlog/tree/main/examples/whois-vh">https://github.com/decentralized-identity/vhlog/tree/main/examples/whois-vh</a></p>
+<dl>
+<dt><strong>Editors:</strong></dt>
+<dd><a path-0="github.com" path-1="swcurran" href="https://github.com/swcurran">Stephen Curran</a></dd>
+<dt><strong>Participate:</strong></dt>
+<dd><a path-0="github.com" path-1="decentralized-identity" path-2="vhlog" href="https://github.com/decentralized-identity/vhlog">GitHub repo</a></dd>
+<dd><a path-0="github.com" path-1="decentralized-identity" path-2="vhlog" path-3="issues" href="https://github.com/decentralized-identity/vhlog/issues">File a bug</a></dd>
+<dt><strong>Related Specifications:</strong></dt>
+<dd><a path-0=".." path-1="next" path-2="" href="../../next/">VH Log</a> — the base specification this example builds on.</dd>
+<dd><a path-0="identity.foundation" path-1="didwebvh" path-2="" href="https://identity.foundation/didwebvh/">did:webvh</a> — defines the <code>/whois</code> presentation that
+whois-vh gives a verifiable history.</dd>
+<dt><strong>Other Example Extensions:</strong></dt>
+<dd><a path-0="didvh" path-1="" href="../didvh/">didvh</a> — the <code>did:vh</code> DID method.</dd>
+<dd><a path-0="doc-vh" path-1="" href="../doc-vh/">doc-vh</a> — the published versions of a document.</dd>
+</dl>
+<hr>
+<h2 id="abstract"><span class="spec-up-heading-text">Abstract</span><a class="toc-anchor" href="#abstract">§</a></h2>
+<p>The <code>/whois</code> DID URL path of <code>did:webvh</code> [<a class="spec-reference" href="#ref:DIDWEBVH">DIDWEBVH</a>] lets a relying party
+learn about the controller of a DID: dereferencing <code>&lt;did&gt;/whois</code> returns a
+Verifiable Presentation, signed by the DID, containing Verifiable Credentials
+[<a class="spec-reference" href="#ref:VC-DATA-MODEL-2.0">VC-DATA-MODEL-2.0</a>] about the DID. Repeating the process with the
+<code>/whois</code> of each credential’s issuer gives a simple, decentralized trust
+registry.</p>
+<p>whois-vh gives that presentation a verifiable history. It is an <a class="term-reference" href="#term:extension">extension</a>
+of the Verifiable History Log (VH Log) [<a class="spec-reference" href="#ref:VHLOG">VHLOG</a>] in which each
+<a class="term-reference" href="#term:state">state</a> object is a <code>/whois</code> presentation. With it, a relying party can
+see not only the credentials the DID’s controller presents today, but also which
+it presented at any earlier time, and can be sure that the history it sees is the
+one the controller published. whois-vh works with any DID method.</p>
+<p>This document is an example. It shows an <a class="term-reference" href="#term:extension">extension</a> whose
+<a class="term-reference" href="#term:state">state</a> object is signed data of its own, found through a DID rather than
+named by one, and read for its latest version.</p>
+<h2 id="whois-vh-specification"><span class="spec-up-heading-text">whois-vh Specification</span><a class="toc-anchor" href="#whois-vh-specification">§</a></h2>
+<h3 id="conformance"><span class="spec-up-heading-text">Conformance</span><a class="toc-anchor" href="#conformance">§</a></h3>
+<p>As well as sections marked as non-normative, all examples and notes in this
+specification are non-normative. Everything else in this specification is
+normative.</p>
+<p>The key words <strong>MAY</strong>, <strong>MUST</strong>, <strong>MUST NOT</strong>, <strong>NOT REQUIRED</strong>,
+<strong>RECOMMENDED</strong>, <strong>REQUIRED</strong>, <strong>SHOULD</strong>, and <strong>SHOULD NOT</strong> in this
+specification are to be interpreted as described in BCP 14 [<a class="spec-reference" href="#ref:RFC2119">RFC2119</a>]
+[<a class="spec-reference" href="#ref:RFC8174">RFC8174</a>] when, and only when, they appear in all capitals, as shown
+here.</p>
+<p>A whois-vh log <strong>MUST</strong> be created, updated and verified as defined in VH Log
+[<a class="spec-reference" href="#ref:VHLOG">VHLOG</a>], together with the additional rules in this specification.</p>
+<h3 id="overview"><span class="spec-up-heading-text">Overview</span><a class="toc-anchor" href="#overview">§</a></h3>
+<p><em>This section is non-normative.</em></p>
+<ol>
+<li>The controller of a DID (the <em>subject</em>) creates a VH Log log, the
+<em>whois log</em>. It is the <a class="term-reference" href="#term:log-controller">Log Controller</a> of the log.</li>
+<li>It adds a <a href="#the-whoisvh-service"><code>WhoisVH</code> service</a> to the subject’s
+DIDDoc, naming the log by its <a class="term-reference" href="#term:scid">SCID</a> and saying where it is published.</li>
+<li>Each <a class="term-reference" href="#term:state">state</a> object in the log is a <a href="#the-whois-presentation">whois
+presentation</a>: a Verifiable Presentation held and
+signed by the subject, containing the credentials about the subject that the
+controller chooses to present. To change what it presents, the controller adds
+an entry with a new presentation.</li>
+<li>A relying party that wants to know about the subject resolves the DID, finds
+the service, reads and verifies the log, and gets the presentation of the
+latest version, or of the version active at a time it chooses. It then
+decides for itself which credentials, and which issuers, matter to it.</li>
+</ol>
+<h3 id="relationship-to-vh-log"><span class="spec-up-heading-text">Relationship to VH Log</span><a class="toc-anchor" href="#relationship-to-vh-log">§</a></h3>
+<p>VH Log requires an <a class="term-reference" href="#term:extension">extension</a> to define six things (<a path-0=".." path-1="next" path-2="#what-an-extension-defines" href="../../next/#what-an-extension-defines">What an Extension
+Defines</a>). whois-vh defines them as
+follows:</p>
+<table>
+<thead>
+<tr>
+<th>VH Log requires</th>
+<th>whois-vh defines</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The <a class="term-reference" href="#term:state">state</a> object</td>
+<td>A <a href="#the-whois-presentation">whois presentation</a>.</td>
+</tr>
+<tr>
+<td>The log identifier</td>
+<td><code>whois-vh:&lt;SCID&gt;</code>. See <a href="#the-log-identifier">The Log Identifier</a>.</td>
+</tr>
+<tr>
+<td>Obtaining the log</td>
+<td>From the location named in the subject’s <a href="#the-whoisvh-service"><code>WhoisVH</code> service</a>, or from a <a class="term-reference" href="#term:watcher">watcher</a>.</td>
+</tr>
+<tr>
+<td>The specification version parameter</td>
+<td><code>specVersion</code>, as defined by VH Log.</td>
+</tr>
+<tr>
+<td>The read interface</td>
+<td>A <a href="#reading-a-whois-log">whois read</a> of a DID, and the <code>/whois</code> DID URL path.</td>
+</tr>
+<tr>
+<td>The result for a deactivated log</td>
+<td>No presentation is returned. See <a href="#deactivation">Deactivation</a>.</td>
+</tr>
+</tbody>
+</table>
+<p>whois-vh uses the terms of VH Log. It names the log file <code>whois.jsonl</code> and the
+<a path-0=".." path-1="next" path-2="#the-witness-proofs-file" href="../../next/#the-witness-proofs-file">witness proofs file</a> <code>whois-witness.json</code>.
+It defines no additional <a class="term-reference" href="#term:parameters">parameters</a> or algorithms, uses the size limits
+of VH Log, and returns the <a class="term-reference" href="#term:state">state</a> object of the selected version, not a
+<a path-0=".." path-1="next" path-2="#combined-results" href="../../next/#combined-results">combined result</a>: a relying party needs only the
+credentials presented at one time.</p>
+<h3 id="the-log-identifier"><span class="spec-up-heading-text">The Log Identifier</span><a class="toc-anchor" href="#the-log-identifier">§</a></h3>
+<p>The identifier of a whois log is the string <code>whois-vh:</code> followed by the
+<a class="term-reference" href="#term:scid">SCID</a> of the log:</p>
+<div class="spec-up-code-block-wrapper"><pre class="language-abnf spec-up-code-block"><code class="language-abnf" id="spec-up-code-copy-target-1"><span class="token definition keyword">whois-vh-id</span> <span class="token operator">=</span> <span class="token string">"whois-vh:"</span> <span class="token rule">scid</span>
+<span class="token definition keyword">scid</span>        <span class="token operator">=</span> <span class="token repetition operator">46</span><span class="token rule">base58-char</span>
+<span class="token definition keyword">base58-char</span> <span class="token operator">=</span> <span class="token range number">%x31-39</span> <span class="token operator">/</span> <span class="token range number">%x41-48</span> <span class="token operator">/</span> <span class="token range number">%x4A-4E</span> <span class="token operator">/</span> <span class="token range number">%x50-5A</span> <span class="token operator">/</span> <span class="token range number">%x61-6B</span> <span class="token operator">/</span> <span class="token range number">%x6D-7A</span>
+</code></pre><wa-copy-button class="spec-up-code-copy-button" from="spec-up-code-copy-target-1" copy-label="Copy" success-label="Copied" error-label="Copy failed"></wa-copy-button></div>
+<p>The log identifier does not appear in the log. When the log is created, the
+<code>{SCID}</code> placeholder is not needed in the <a class="term-reference" href="#term:state">state</a> object.</p>
+<h3 id="the-whois-presentation"><span class="spec-up-heading-text">The Whois Presentation</span><a class="toc-anchor" href="#the-whois-presentation">§</a></h3>
+<p>The <code>state</code> of each <a class="term-reference" href="#term:log-entry">log entry</a> that has one <strong>MUST</strong> be a <em>whois
+presentation</em>: a Verifiable Presentation [<a class="spec-reference" href="#ref:VC-DATA-MODEL-2.0">VC-DATA-MODEL-2.0</a>] that meets the
+following rules. An entry whose <code>state</code> does not meet the rules marked
+<em>(structural)</em> fails verification, as defined in step 6 of <a path-0=".." path-1="next" path-2="#processing-the-log" href="../../next/#processing-the-log">Processing the
+Log</a>.</p>
+<ol>
+<li><em>(structural)</em> It <strong>MUST</strong> conform to [<a class="spec-reference" href="#ref:VC-DATA-MODEL-2.0">VC-DATA-MODEL-2.0</a>], with
+<code>VerifiablePresentation</code> in its <code>type</code>.</li>
+<li><em>(structural)</em> Its <code>holder</code> <strong>MUST</strong> be the subject DID: the DID whose
+DIDDoc has the <a href="#the-whoisvh-service"><code>WhoisVH</code> service</a> that names the
+log. The <code>holder</code> of every whois presentation in a log <strong>MUST</strong> be the same.</li>
+<li><em>(structural)</em> It <strong>MUST</strong> include <code>verifiableCredential</code>, an array that <strong>MAY</strong>
+be empty. An empty array means that the subject presents no credentials.</li>
+<li><em>(structural)</em> The <code>credentialSubject.id</code> of each credential in it <strong>MUST</strong> be
+the subject DID, or an identifier listed in the <code>alsoKnownAs</code> property of the
+subject’s DIDDoc. For an enveloped credential, the rule applies to the
+credential it contains.</li>
+<li>It <strong>MUST</strong> be secured by a <a class="term-reference" href="#term:data-integrity">Data Integrity</a> proof with a
+<code>proofPurpose</code> of <code>authentication</code>, whose <code>verificationMethod</code> is a
+verification method of the subject DID listed in the <code>authentication</code>
+relationship of the subject’s DIDDoc, as resolved for the <code>versionTime</code> of the
+<a class="term-reference" href="#term:log-entry">log entry</a>. This rule is checked when the presentation is returned, as
+defined in <a href="#reading-a-whois-log">Reading a Whois Log</a>.</li>
+</ol>
+<p>A whois presentation <strong>SHOULD NOT</strong> include a <code>challenge</code> or <code>domain</code> in its
+proof, since it is presented to every relying party.</p>
+<p>The keys that sign <a class="term-reference" href="#term:log-entries">log entries</a> are separate from those of the subject
+DID, although a controller <strong>MAY</strong> use the same keys for both.</p>
+<wa-callout id="note-1" class="spec-up-notice spec-up-notice--note" variant="brand" appearance="filled-outlined"><wa-icon library="spec-up" slot="icon" name="circle-info" label="note"></wa-icon><div class="spec-up-notice-heading"><a class="notice-link" href="#note-1">NOTE</a></div><p>The proof on the presentation binds its content to the subject DID. The proofs on
+the <a class="term-reference" href="#term:log-entry">log entry</a> bind the presentation into the history. Both are needed: the
+first shows that the subject presented the credentials, and the second that this
+presentation is the one in effect at the entry’s <code>versionTime</code>, and that no other
+was in effect in between.</p>
+</wa-callout>
+<wa-callout id="example-1" class="spec-up-notice spec-up-notice--example" variant="neutral" appearance="filled-outlined"><div class="spec-up-notice-heading"><a class="notice-link" href="#example-1">EXAMPLE</a></div><p>A whois presentation, shortened:</p>
+<div class="spec-up-code-block-wrapper"><pre class="language-json spec-up-code-block"><code class="language-json" id="spec-up-code-copy-target-2"><span class="token punctuation">{</span>
+  <span class="token property">"@context"</span><span class="token operator">:</span> <span class="token punctuation">[</span><span class="token string">"https://www.w3.org/ns/credentials/v2"</span><span class="token punctuation">]</span><span class="token punctuation">,</span>
+  <span class="token property">"type"</span><span class="token operator">:</span> <span class="token punctuation">[</span><span class="token string">"VerifiablePresentation"</span><span class="token punctuation">]</span><span class="token punctuation">,</span>
+  <span class="token property">"holder"</span><span class="token operator">:</span> <span class="token string">"did:webvh:QmfGEUAcMpzo25kF2Rhn8L5FAXysfGnkzjwdKoNPi615XQ:example.com"</span><span class="token punctuation">,</span>
+  <span class="token property">"verifiableCredential"</span><span class="token operator">:</span> <span class="token punctuation">[</span>
+    <span class="token punctuation">{</span>
+      <span class="token property">"@context"</span><span class="token operator">:</span> <span class="token punctuation">[</span><span class="token string">"https://www.w3.org/ns/credentials/v2"</span><span class="token punctuation">]</span><span class="token punctuation">,</span>
+      <span class="token property">"type"</span><span class="token operator">:</span> <span class="token punctuation">[</span><span class="token string">"VerifiableCredential"</span><span class="token punctuation">,</span> <span class="token string">"BusinessRegistrationCredential"</span><span class="token punctuation">]</span><span class="token punctuation">,</span>
+      <span class="token property">"issuer"</span><span class="token operator">:</span> <span class="token string">"did:webvh:QmRegistry...:registry.example.gov"</span><span class="token punctuation">,</span>
+      <span class="token property">"credentialSubject"</span><span class="token operator">:</span> <span class="token punctuation">{</span>
+        <span class="token property">"id"</span><span class="token operator">:</span> <span class="token string">"did:webvh:QmfGEUAcMpzo25kF2Rhn8L5FAXysfGnkzjwdKoNPi615XQ:example.com"</span><span class="token punctuation">,</span>
+        <span class="token property">"legalName"</span><span class="token operator">:</span> <span class="token string">"Example Mining Ltd."</span>
+      <span class="token punctuation">}</span><span class="token punctuation">,</span>
+      <span class="token property">"proof"</span><span class="token operator">:</span> <span class="token punctuation">{</span> <span class="token property">"type"</span><span class="token operator">:</span> <span class="token string">"DataIntegrityProof"</span><span class="token punctuation">,</span> <span class="token property">"..."</span><span class="token operator">:</span> <span class="token string">"..."</span> <span class="token punctuation">}</span>
+    <span class="token punctuation">}</span>
+  <span class="token punctuation">]</span><span class="token punctuation">,</span>
+  <span class="token property">"proof"</span><span class="token operator">:</span> <span class="token punctuation">{</span>
+    <span class="token property">"type"</span><span class="token operator">:</span> <span class="token string">"DataIntegrityProof"</span><span class="token punctuation">,</span>
+    <span class="token property">"cryptosuite"</span><span class="token operator">:</span> <span class="token string">"eddsa-jcs-2022"</span><span class="token punctuation">,</span>
+    <span class="token property">"proofPurpose"</span><span class="token operator">:</span> <span class="token string">"authentication"</span><span class="token punctuation">,</span>
+    <span class="token property">"verificationMethod"</span><span class="token operator">:</span> <span class="token string">"did:webvh:QmfGEUAcMpzo25kF2Rhn8L5FAXysfGnkzjwdKoNPi615XQ:example.com#key-1"</span><span class="token punctuation">,</span>
+    <span class="token property">"proofValue"</span><span class="token operator">:</span> <span class="token string">"z..."</span>
+  <span class="token punctuation">}</span>
+<span class="token punctuation">}</span>
+</code></pre><wa-copy-button class="spec-up-code-copy-button" from="spec-up-code-copy-target-2" copy-label="Copy" success-label="Copied" error-label="Copy failed"></wa-copy-button></div>
+</wa-callout>
+<h3 id="the-whoisvh-service"><span class="spec-up-heading-text">The <code>WhoisVH</code> Service</span><a class="toc-anchor" href="#the-whoisvh-service">§</a></h3>
+<p>The controller of the subject DID links the DID to its whois log by adding a
+service of type <code>WhoisVH</code> to the subject’s DIDDoc [<a class="spec-reference" href="#ref:DID-CORE">DID-CORE</a>]. A DIDDoc
+<strong>MUST NOT</strong> have more than one <code>WhoisVH</code> service. Its <code>serviceEndpoint</code> <strong>MUST</strong>
+be a map with the following properties:</p>
+<ul>
+<li><code>log</code> — <strong>REQUIRED</strong>. The <a href="#the-log-identifier">log identifier</a> of the whois
+log.</li>
+<li><code>src</code> — <strong>OPTIONAL</strong>. An <code>https</code> URL naming the location where the log is
+published. The log file is at <code>&lt;src&gt;/whois.jsonl</code> and the witness proofs file
+at <code>&lt;src&gt;/whois-witness.json</code>, after any trailing <code>/</code> is removed from <code>src</code>.</li>
+</ul>
+<div class="spec-up-code-block-wrapper"><pre class="language-json spec-up-code-block"><code class="language-json" id="spec-up-code-copy-target-3"><span class="token punctuation">{</span>
+  <span class="token property">"id"</span><span class="token operator">:</span> <span class="token string">"did:webvh:QmfGEUAcMpzo25kF2Rhn8L5FAXysfGnkzjwdKoNPi615XQ:example.com#whois-vh"</span><span class="token punctuation">,</span>
+  <span class="token property">"type"</span><span class="token operator">:</span> <span class="token string">"WhoisVH"</span><span class="token punctuation">,</span>
+  <span class="token property">"serviceEndpoint"</span><span class="token operator">:</span> <span class="token punctuation">{</span>
+    <span class="token property">"log"</span><span class="token operator">:</span> <span class="token string">"whois-vh:QmPEQVM1JPTyrvEgBcDXwjK4TeyLGSX1PxjgyeAisdWM1p"</span><span class="token punctuation">,</span>
+    <span class="token property">"src"</span><span class="token operator">:</span> <span class="token string">"https://example.com/whois"</span>
+  <span class="token punctuation">}</span>
+<span class="token punctuation">}</span>
+</code></pre><wa-copy-button class="spec-up-code-copy-button" from="spec-up-code-copy-target-3" copy-label="Copy" success-label="Copied" error-label="Copy failed"></wa-copy-button></div>
+<p>The link is two-way. The service names the log by its <a class="term-reference" href="#term:scid">SCID</a>, so a log at
+the location, or from a <a class="term-reference" href="#term:watcher">watcher</a>, with any other <a class="term-reference" href="#term:scid">SCID</a> is
+rejected; and every presentation in the log is held and signed by the subject
+DID. Neither the log nor the presentations can be attributed to another DID.</p>
+<p>To move the log, the controller publishes it at the new location and updates
+<code>src</code>. To start a new log, the controller changes <code>log</code>; the subject’s DIDDoc
+history then shows which log was in effect at any time.</p>
+<h3 id="reading-a-whois-log"><span class="spec-up-heading-text">Reading a Whois Log</span><a class="toc-anchor" href="#reading-a-whois-log">§</a></h3>
+<p>A <em>whois read</em> takes a subject DID and the VH Log <a path-0=".." path-1="next" path-2="#read-options" href="../../next/#read-options">read
+options</a>, and returns a whois presentation and the VH
+Log <a path-0=".." path-1="next" path-2="#read-result" href="../../next/#read-result">read result</a>. A <a class="term-reference" href="#term:log-verifier">Log Verifier</a> that performs
+a whois read <strong>MUST</strong> carry out <a path-0=".." path-1="next" path-2="#read-and-verify" href="../../next/#read-and-verify">Read and Verify</a>,
+with the following in place of its steps 1 and 2:</p>
+<ol>
+<li><strong>The subject.</strong> Resolve the subject DID [<a class="spec-reference" href="#ref:DID-RESOLUTION">DID-RESOLUTION</a>]. If it cannot
+be resolved, the result is the <code>notFound</code> error. If it is deactivated, the
+result is the <code>notFound</code> error, and the read result includes
+<code>subjectDeactivated: true</code>.</li>
+<li><strong>The service.</strong> Find the <code>WhoisVH</code> service in the subject’s DIDDoc. If there
+is none, or it is not valid, the result is the <code>notFound</code> error.</li>
+<li><strong>Getting the log.</strong> Retrieve the log from <code>src</code>, if given, as defined in
+<a path-0=".." path-1="next" path-2="#retrieving-over-https" href="../../next/#retrieving-over-https">Retrieving over HTTPS</a>. Otherwise, or if
+it is not found there, the <a class="term-reference" href="#term:log-verifier">Log Verifier</a> <strong>MAY</strong> retrieve it from a
+<a class="term-reference" href="#term:watcher">watcher</a> by its <a class="term-reference" href="#term:scid">SCID</a>. If the log is not found, the result is
+the <code>notFound</code> error.</li>
+</ol>
+<p>In <a path-0=".." path-1="next" path-2="#processing-the-log" href="../../next/#processing-the-log">Processing the Log</a>, the <a class="term-reference" href="#term:scid">SCID</a> of the
+first entry <strong>MUST</strong> be the <a class="term-reference" href="#term:scid">SCID</a> in the <code>log</code> property of the service.</p>
+<p>Once the version has been selected, the <a class="term-reference" href="#term:log-verifier">Log Verifier</a> <strong>MUST</strong> verify the
+proof on its whois presentation, as defined in <a href="#the-whois-presentation">The Whois
+Presentation</a>, resolving the subject DID with the
+<code>versionTime</code> of the selected <a class="term-reference" href="#term:log-entry">log entry</a>. If the proof is not valid, the
+read fails with the <code>invalidPresentation</code> error. A version whose presentation is
+not valid is an error, not a reason to return an earlier version: the subject’s
+controller is responsible for what it publishes.</p>
+<p>The result is returned as a JSON object with the whois presentation in
+<code>presentation</code>, and the items of the VH Log <a path-0=".." path-1="next" path-2="#read-result" href="../../next/#read-result">Read
+Result</a> in <code>metadata</code>. Errors are reported with the
+names of the VH Log <a path-0=".." path-1="next" path-2="#error-conditions" href="../../next/#error-conditions">error conditions</a>, and the
+<code>invalidPresentation</code> error defined here.</p>
+<p>A whois read verifies the log and the presentation. It does not verify the
+credentials in the presentation, or evaluate their issuers: that is up to the
+relying party, as described in <a href="#following-issuers">Following Issuers</a>.</p>
+<wa-callout id="example-2" class="spec-up-notice spec-up-notice--example" variant="neutral" appearance="filled-outlined"><div class="spec-up-notice-heading"><a class="notice-link" href="#example-2">EXAMPLE</a></div><p>The result of a whois read, shortened:</p>
+<div class="spec-up-code-block-wrapper"><pre class="language-json spec-up-code-block"><code class="language-json" id="spec-up-code-copy-target-4"><span class="token punctuation">{</span>
+  <span class="token property">"presentation"</span><span class="token operator">:</span> <span class="token punctuation">{</span> <span class="token property">"type"</span><span class="token operator">:</span> <span class="token punctuation">[</span><span class="token string">"VerifiablePresentation"</span><span class="token punctuation">]</span><span class="token punctuation">,</span> <span class="token property">"..."</span><span class="token operator">:</span> <span class="token string">"..."</span> <span class="token punctuation">}</span><span class="token punctuation">,</span>
+  <span class="token property">"metadata"</span><span class="token operator">:</span> <span class="token punctuation">{</span>
+    <span class="token property">"versionId"</span><span class="token operator">:</span> <span class="token string">"3-QmRRaLXwc6BjBuBPosSupJwEQ8w9f3znP7yfbpGfwcnLr6"</span><span class="token punctuation">,</span>
+    <span class="token property">"versionTime"</span><span class="token operator">:</span> <span class="token string">"2026-11-02T16:20:00Z"</span><span class="token punctuation">,</span>
+    <span class="token property">"created"</span><span class="token operator">:</span> <span class="token string">"2026-03-14T09:00:00Z"</span><span class="token punctuation">,</span>
+    <span class="token property">"updated"</span><span class="token operator">:</span> <span class="token string">"2026-11-02T16:20:00Z"</span><span class="token punctuation">,</span>
+    <span class="token property">"scid"</span><span class="token operator">:</span> <span class="token string">"QmPEQVM1JPTyrvEgBcDXwjK4TeyLGSX1PxjgyeAisdWM1p"</span><span class="token punctuation">,</span>
+    <span class="token property">"deactivated"</span><span class="token operator">:</span> <span class="token boolean">false</span><span class="token punctuation">,</span>
+    <span class="token property">"ttl"</span><span class="token operator">:</span> <span class="token number">86400</span><span class="token punctuation">,</span>
+    <span class="token property">"watchers"</span><span class="token operator">:</span> <span class="token punctuation">[</span><span class="token string">"https://watcher.example.org"</span><span class="token punctuation">]</span>
+  <span class="token punctuation">}</span>
+<span class="token punctuation">}</span>
+</code></pre><wa-copy-button class="spec-up-code-copy-button" from="spec-up-code-copy-target-4" copy-label="Copy" success-label="Copied" error-label="Copy failed"></wa-copy-button></div>
+</wa-callout>
+<h4 id="the-whois-did-url-path"><span class="spec-up-heading-text">The <code>/whois</code> DID URL Path</span><a class="toc-anchor" href="#the-whois-did-url-path">§</a></h4>
+<p>A DID URL dereferencer that supports whois-vh dereferences the DID URL
+<code>&lt;did&gt;/whois</code> as a whois read of <code>&lt;did&gt;</code>, when the DIDDoc has a <code>WhoisVH</code>
+service. The <code>versionId</code>, <code>versionTime</code> and <code>versionNumber</code> DID URL query
+parameters are passed as the read options of the same name, as in
+<code>&lt;did&gt;/whois?versionTime=2026-06-01T00:00:00Z</code>. The result is the whois
+presentation, with media type <code>application/vp</code>.</p>
+<p>A DIDDoc <strong>SHOULD NOT</strong> have both a <code>WhoisVH</code> service and a <code>did:webvh</code> <code>/whois</code>
+<code>PathHandler</code> service. A dereferencer that does not support whois-vh
+ignores the <code>WhoisVH</code> service.</p>
+<h4 id="deactivation"><span class="spec-up-heading-text">Deactivation</span><a class="toc-anchor" href="#deactivation">§</a></h4>
+<p>When the whois log is deactivated, a whois read of the latest version returns no
+presentation, and <code>deactivated</code> is <code>true</code>. The subject then presents no
+credentials. A presentation of an earlier version can still be read by selecting
+that version.</p>
+<h3 id="following-issuers"><span class="spec-up-heading-text">Following Issuers</span><a class="toc-anchor" href="#following-issuers">§</a></h3>
+<p><em>This section is non-normative.</em></p>
+<p>To learn about the issuer of a credential in a whois presentation, a relying
+party performs a whois read of the issuer’s DID, and repeats the process, much
+like walking a Certificate Authority hierarchy, until it reaches an issuer it
+already trusts or decides to stop. With whois-vh, each step can be taken <em>as of</em>
+a time: to check a credential presented in the past, the relying party reads each
+whois log with the <code>versionTime</code> at which the credential was presented, and sees
+which credentials each party presented then.</p>
+<p>A relying party:</p>
+<ul>
+<li>verifies each credential it relies on, including its status, according to the
+credential’s own specification;</li>
+<li>limits the depth of the walk, and keeps a list of issuers it trusts or does not
+trust, so that it stops early;</li>
+<li>treats the whois presentation as claims by the subject, backed only by the
+credentials in it.</li>
+</ul>
+<h3 id="using-whois-vh-with-vh-log-features"><span class="spec-up-heading-text">Using whois-vh with VH Log Features</span><a class="toc-anchor" href="#using-whois-vh-with-vh-log-features">§</a></h3>
+<p><em>This section is non-normative.</em></p>
+<ul>
+<li><strong><a class="term-reference" href="#term:witnesses">Witnesses</a>.</strong> An ecosystem can require the whois logs of its members
+to be witnessed by its governing body, so that a member cannot show different
+credentials to different parties.</li>
+<li><strong><a class="term-reference" href="#term:watchers">Watchers</a>.</strong> A relying party that walks issuer chains often can run a
+<a class="term-reference" href="#term:watcher">watcher</a>, or use one its ecosystem runs, to hold the whois logs it reads,
+and so detect a forked log.</li>
+<li><strong>Heartbeat.</strong> A controller that sets a <code>heartbeat</code> commits to republishing its
+presentation at least once a period, so a relying party is not shown a
+presentation that the controller stopped maintaining long ago.</li>
+<li><strong>Leaving out <code>state</code>.</strong> An entry that only changes <a class="term-reference" href="#term:parameters">parameters</a>, such as
+rotating keys, leaves the presentation unchanged.</li>
+</ul>
+<h2 id="security-and-privacy-considerations"><span class="spec-up-heading-text">Security and Privacy Considerations</span><a class="toc-anchor" href="#security-and-privacy-considerations">§</a></h2>
+<p><em>This section is non-normative.</em></p>
+<p>The <a path-0=".." path-1="next" path-2="#security-considerations" href="../../next/#security-considerations">security</a> and
+<a path-0=".." path-1="next" path-2="#privacy-considerations" href="../../next/#privacy-considerations">privacy</a> considerations of VH Log apply to
+whois-vh. In addition:</p>
+<ul>
+<li><strong>Trust comes from the issuers.</strong> A valid whois log shows only that the subject
+presented the credentials. Each credential is as trustworthy as its issuer, and
+is verified, including its status, by the relying party.</li>
+<li><strong>The subject DID is the root of the binding.</strong> An attacker who controls the
+subject’s DIDDoc can point the <code>WhoisVH</code> service at a log of its own. The history
+of the DIDDoc, for DID methods that have one, shows when the service changed.</li>
+<li><strong>Withdrawn credentials.</strong> Removing a credential from the presentation does not
+revoke it, and earlier versions of the log still contain it. A credential that
+is no longer valid is revoked by its issuer.</li>
+<li><strong>Disclosure.</strong> Everything in a whois presentation, including every earlier
+version, is public and permanent. Credentials with personal data, or about
+natural persons, do not belong in it.</li>
+<li><strong>Surveillance.</strong> Reading a whois log reveals the relying party’s interest in
+the subject to the host of the log. Retrieving logs from a <a class="term-reference" href="#term:watcher">watcher</a>
+avoids contacting the subject’s own infrastructure.</li>
+</ul>
+<h2 id="definitions"><span class="spec-up-heading-text">Definitions</span><a class="toc-anchor" href="#definitions">§</a></h2>
+<p>Terms defined in VH Log [<a class="spec-reference" href="#ref:VHLOG">VHLOG</a>] that are not listed here have the meaning given
+there.</p>
+<dl>
+<dt><span id="term:extensions"><span id="term:extension">extension</span></span></dt>
+<dd>A specification that builds on VH Log, as defined in <a path-0=".." path-1="next" path-2="#vh-log-extensions" href="../../next/#vh-log-extensions">VH Log
+Extensions</a>. This document is one.</dd>
+<dt><span id="term:log-controllers"><span id="term:log-controller">Log Controller</span></span></dt>
+<dd>The entity that controls a log, as defined in VH Log
+[<a class="spec-reference" href="#ref:VHLOG">VHLOG</a>].</dd>
+<dt><span id="term:log-verifiers"><span id="term:log-verifier">Log Verifier</span></span></dt>
+<dd>Software that reads and verifies a log, as defined in VH Log
+[<a class="spec-reference" href="#ref:VHLOG">VHLOG</a>].</dd>
+<dt><span id="term:log-entries"><span id="term:log-entry">log entry</span></span></dt>
+<dd>One version of a log: a line of the log file, as defined in <a path-0=".." path-1="next" path-2="#the-vh-log-file" href="../../next/#the-vh-log-file">The VH Log
+File</a>.</dd>
+<dt><span id="term:parameter"><span id="term:parameters">parameters</span></span></dt>
+<dd>The <code>parameters</code> object of a <a class="term-reference" href="#term:log-entry">log entry</a>, as defined in <a path-0=".." path-1="next" path-2="#vh-log-parameters" href="../../next/#vh-log-parameters">VH Log
+Parameters</a>.</dd>
+<dt><span id="term:scids"><span id="term:scid">SCID</span></span></dt>
+<dd>The self-certifying identifier of a log, as defined in <a path-0=".." path-1="next" path-2="#scid-generation-and-verification" href="../../next/#scid-generation-and-verification">SCID Generation and
+Verification</a>.</dd>
+<dt><span id="term:state">state</span></dt>
+<dd>The versioned object of a log, as defined in VH Log [<a class="spec-reference" href="#ref:VHLOG">VHLOG</a>].</dd>
+<dt><span id="term:watchers"><span id="term:watcher">watcher</span></span></dt>
+<dd>A service that retrieves, verifies, archives and re-serves logs, indexed by
+<a class="term-reference" href="#term:scid">SCID</a>, as defined in <a path-0=".." path-1="next" path-2="#watchers" href="../../next/#watchers">Watchers</a>.</dd>
+<dt><span id="term:witnesses"><span id="term:witness">witness</span></span></dt>
+<dd>A party that approves each entry of a log before it is published, as defined in
+<a path-0=".." path-1="next" path-2="#witnesses" href="../../next/#witnesses">Witnesses</a>.</dd>
+<dt><span id="term:data-integrity">Data Integrity</span></dt>
+<dd><a path-0="www.w3.org" path-1="TR" path-2="vc-data-integrity" path-3="" href="https://www.w3.org/TR/vc-data-integrity/">W3C Data Integrity</a>, the proof format
+of VH Log.</dd>
+</dl>
+<h2 id="references"><span class="spec-up-heading-text">References</span><a class="toc-anchor" href="#references">§</a></h2>
+<p>
+</p><dl class="reference-list">
+      <dt id="ref:DID-CORE">DID-CORE</dt>
+      <dd>
+        <cite><a href="https://www.w3.org/TR/did-core/">Decentralized Identifiers (DIDs) v1.0</a></cite>.
+        Manu Sporny; Amy Guy; Markus Sabadello; Drummond Reed; 2022-07-19. <span class="reference-status">Status: REC</span>.
+      </dd>
+    
+      <dt id="ref:DID-RESOLUTION">DID-RESOLUTION</dt>
+      <dd>
+        <cite><a href="https://www.w3.org/TR/did-resolution/">Decentralized Identifier Resolution (DID Resolution) v0.3</a></cite>.
+        Markus Sabadello; Dmitri Zagidulin; 2025-03-01. <span class="reference-status">Status: W3C Working Draft</span>.
+      </dd>
+    
+      <dt id="ref:DIDWEBVH">DIDWEBVH</dt>
+      <dd>
+        <cite><a href="https://identity.foundation/didwebvh/next/">The did:webvh DID Method (Editors Draft)</a></cite>.
+        Stephen Curran; John Jordan; Andrew Whitehead; Brian Richter; Michel Sahli; Martina Kolpondinos; Dmitri Zagidulin; n.d.. <span class="reference-status">Status: Editors Draft</span>.
+      </dd>
+    
+      <dt id="ref:RFC2119">RFC2119</dt>
+      <dd>
+        <cite><a href="https://www.rfc-editor.org/rfc/rfc2119">Key words for use in RFCs to Indicate Requirement Levels</a></cite>.
+        S. Bradner; 1997-03. <span class="reference-status">Status: Best Current Practice</span>.
+      </dd>
+    
+      <dt id="ref:RFC8174">RFC8174</dt>
+      <dd>
+        <cite><a href="https://www.rfc-editor.org/rfc/rfc8174">Ambiguity of Uppercase vs Lowercase in RFC 2119 Key Words</a></cite>.
+        B. Leiba; 2017-05. <span class="reference-status">Status: Best Current Practice</span>.
+      </dd>
+    
+      <dt id="ref:VC-DATA-MODEL-2.0">VC-DATA-MODEL-2.0</dt>
+      <dd>
+        <cite><a href="https://www.w3.org/TR/vc-data-model-2.0/">Verifiable Credentials Data Model v2.0</a></cite>.
+        Manu Sporny; Ted Thibodeau Jr; Ivan Herman; Gabe Cohen; Michael B. Jones; 2025-05-15. <span class="reference-status">Status: W3C Recommendation</span>.
+      </dd>
+    
+      <dt id="ref:VHLOG">VHLOG</dt>
+      <dd>
+        <cite><a href="https://identity.foundation/vhlog/">VH Log -- Verifiable History Log</a></cite>.
+        Stephen Curran; n.d.. <span class="reference-status">Status: Editors Draft</span>.
+      </dd>
+    
+</dl>
+<p></p>
+<h2 id="whois-vh-example-changelog"><span class="spec-up-heading-text">whois-vh Example Changelog</span><a class="toc-anchor" href="#whois-vh-example-changelog">§</a></h2>
+<ul>
+<li>Version 0.1 (Example)
+<ul>
+<li>Initial example. Gives the <code>did:webvh</code> <code>/whois</code> presentation a verifiable
+history, as an <a class="term-reference" href="#term:extension">extension</a> of VH Log v0.1.</li>
+</ul>
+</li>
+</ul>
+
+            </article>
+          </main>
+        </wa-page>
+
+        
+      <wa-drawer id="repo_issues_drawer" class="spec-up-issues-drawer" label="GitHub Issues" placement="end" light-dismiss>
+        <div class="spec-up-issues-search-row">
+          <wa-input id="repo_issue_search" type="search" placeholder="Search open issues" autocomplete="off" spellcheck="false" size="small">
+            <wa-icon library="spec-up" slot="start" name="search" label="Search GitHub issues"></wa-icon>
+            <span slot="end" class="spec-up-issues-search-end">
+              <span id="repo_issue_search_spinner" class="spec-up-issues-search-spinner" hidden aria-hidden="true">
+                <wa-spinner></wa-spinner>
+              </span>
+              <button id="repo_issue_search_clear" type="button" aria-label="Clear issue search" disabled>Clear</button>
+            </span>
+          </wa-input>
+        </div>
+        <div class="spec-up-issues-panel-wrap">
+          <div id="repo_issue_panel_loading" class="spec-up-issues-panel-loading" aria-hidden="true">
+            <wa-spinner></wa-spinner>
+            <p class="spec-up-issues-panel-empty-msg" hidden>No issues found in this repo</p>
+          </div>
+          <div id="repo_issue_panel" class="spec-up-issues-panel">
+            <p id="repo_issue_status"></p>
+            <ul id="repo_issue_list" class="spec-up-issue-list"></ul>
+            <div id="repo_issue_load_more" class="spec-up-issues-loading" hidden>
+              <wa-spinner></wa-spinner>
+              <span>Loading more issues…</span>
+            </div>
+          </div>
+        </div>
+      </wa-drawer>
+    
+
+        
+        <template id="spec_up_config">{&quot;title&quot;:&quot;whois-vh -- Verifiable History for /whois (Example Extension)&quot;,&quot;spec_directory&quot;:&quot;./examples/whois-vh/spec&quot;,&quot;markdown_paths&quot;:[&quot;header.md&quot;,&quot;abstract.md&quot;,&quot;specification.md&quot;,&quot;security_and_privacy.md&quot;,&quot;definitions.md&quot;,&quot;references.md&quot;,&quot;version.md&quot;],&quot;source&quot;:{&quot;host&quot;:&quot;github&quot;,&quot;account&quot;:&quot;decentralized-identity&quot;,&quot;repo&quot;:&quot;vhlog&quot;},&quot;output_path&quot;:&quot;./examples/whois-vh&quot;,&quot;spec_refs&quot;:[{&quot;vhlog&quot;:{&quot;href&quot;:&quot;https://identity.foundation/vhlog/&quot;,&quot;title&quot;:&quot;VH Log -- Verifiable History Log&quot;,&quot;rawDate&quot;:&quot;n.d.&quot;,&quot;authors&quot;:[&quot;Stephen Curran&quot;],&quot;status&quot;:&quot;Editors Draft&quot;}},{&quot;didwebvh&quot;:{&quot;href&quot;:&quot;https://identity.foundation/didwebvh/next/&quot;,&quot;title&quot;:&quot;The did:webvh DID Method (Editors Draft)&quot;,&quot;rawDate&quot;:&quot;n.d.&quot;,&quot;authors&quot;:[&quot;Stephen Curran&quot;,&quot;John Jordan&quot;,&quot;Andrew Whitehead&quot;,&quot;Brian Richter&quot;,&quot;Michel Sahli&quot;,&quot;Martina Kolpondinos&quot;,&quot;Dmitri Zagidulin&quot;],&quot;status&quot;:&quot;Editors Draft&quot;}},{&quot;VC-DATA-MODEL-2.0&quot;:{&quot;href&quot;:&quot;https://www.w3.org/TR/vc-data-model-2.0/&quot;,&quot;title&quot;:&quot;Verifiable Credentials Data Model v2.0&quot;,&quot;rawDate&quot;:&quot;2025-05-15&quot;,&quot;authors&quot;:[&quot;Manu Sporny&quot;,&quot;Ted Thibodeau Jr&quot;,&quot;Ivan Herman&quot;,&quot;Gabe Cohen&quot;,&quot;Michael B. Jones&quot;],&quot;status&quot;:&quot;W3C Recommendation&quot;}},{&quot;DID-RESOLUTION&quot;:{&quot;href&quot;:&quot;https://www.w3.org/TR/did-resolution/&quot;,&quot;title&quot;:&quot;Decentralized Identifier Resolution (DID Resolution) v0.3&quot;,&quot;rawDate&quot;:&quot;2025-03-01&quot;,&quot;authors&quot;:[&quot;Markus Sabadello&quot;,&quot;Dmitri Zagidulin&quot;],&quot;status&quot;:&quot;W3C Working Draft&quot;}},{&quot;DID-EXTENSION-RESOLUTION&quot;:{&quot;href&quot;:&quot;https://www.w3.org/TR/did-extensions-resolution/&quot;,&quot;title&quot;:&quot;DID Resolution Extensions&quot;,&quot;rawDate&quot;:&quot;n.d.&quot;,&quot;authors&quot;:[&quot;Markus Sabadello&quot;],&quot;status&quot;:&quot;W3C Group Note&quot;}}]}</template>
+        <script src="assets/compiled/body.js"></script>
+      </body>
+    </html>
+  

@@ -1,0 +1,25 @@
+{
+  "name": "vhlog",
+  "version": "0.1.0",
+  "description": "The VH Log (Verifiable History Log) specification",
+  "type": "module",
+  "scripts": {
+    "render": "node render.mjs",
+    "edit": "node edit.mjs",
+    "examples": "node examples.mjs"
+  },
+  "keywords": [
+    "verifiable history",
+    "VH Log",
+    "specification"
+  ],
+  "author": "Stephen Curran",
+  "license": "Apache-2.0",
+  "bugs": {
+    "url": "https://github.com/decentralized-identity/vhlog/issues"
+  },
+  "homepage": "https://identity.foundation/vhlog/",
+  "dependencies": {
+    "spec-up": "^0.12.2"
+  }
+}

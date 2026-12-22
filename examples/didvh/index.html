@@ -1,0 +1,1108 @@
+
+    <!DOCTYPE html>
+    <html lang="en" class="wa-theme-default">
+      <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <meta name="color-scheme" content="light dark">
+        
+
+        <title>did:vh on VH Log (Example Extension)</title>
+
+        
+
+        <script>(function(){"use strict";(function(){const r="spec-up-color-scheme",e=document.documentElement,o=window.matchMedia?window.matchMedia("(prefers-color-scheme: dark)"):null;let t="auto";try{const a=window.localStorage.getItem(r);(a==="light"||a==="dark"||a==="auto")&&(t=a)}catch{}const c=t==="auto"?o&&o.matches?"dark":"light":t;e.classList.remove("wa-light","wa-dark"),e.classList.add(c==="dark"?"wa-dark":"wa-light"),e.dataset.theme=c,e.dataset.themePreference=t,e.style.colorScheme=c})()})();</script><link href="assets/compiled/head.css" rel="stylesheet"/><script src="assets/compiled/head.js"></script>
+      </head>
+      <body features="source">
+        <svg id="svg" version="1.1" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="svg-github" viewBox="0 0 20 20">
+    <path fill="currentColor" d="M10 0.247c-5.522 0-10 4.477-10 10 0 4.418 2.865 8.167 6.839 9.489 0.5 0.093 0.683-0.217 0.683-0.481 0-0.238-0.009-1.026-0.014-1.862-2.782 0.605-3.369-1.18-3.369-1.18-0.455-1.156-1.11-1.463-1.11-1.463-0.907-0.621 0.069-0.608 0.069-0.608 1.004 0.071 1.533 1.031 1.533 1.031 0.892 1.529 2.339 1.087 2.91 0.831 0.090-0.646 0.349-1.087 0.635-1.337-2.221-0.253-4.556-1.11-4.556-4.942 0-1.092 0.391-1.984 1.030-2.684-0.104-0.252-0.446-1.269 0.097-2.646 0 0 0.84-0.269 2.751 1.025 0.798-0.222 1.653-0.333 2.503-0.337 0.85 0.004 1.706 0.115 2.505 0.337 1.909-1.294 2.747-1.025 2.747-1.025 0.544 1.378 0.202 2.395 0.098 2.646 0.641 0.7 1.029 1.592 1.029 2.684 0 3.841-2.339 4.687-4.566 4.934 0.359 0.31 0.678 0.919 0.678 1.852 0 1.338-0.012 2.415-0.012 2.744 0 0.266 0.18 0.578 0.687 0.48 3.971-1.324 6.833-5.071 6.833-9.488 0-5.523-4.477-10-10-10z"></path>
+  </symbol>
+  <symbol id="spec-up-icon-github" viewBox="0 0 20 20">
+    <path fill="currentColor" d="M10 0.247c-5.522 0-10 4.477-10 10 0 4.418 2.865 8.167 6.839 9.489 0.5 0.093 0.683-0.217 0.683-0.481 0-0.238-0.009-1.026-0.014-1.862-2.782 0.605-3.369-1.18-3.369-1.18-0.455-1.156-1.11-1.463-1.11-1.463-0.907-0.621 0.069-0.608 0.069-0.608 1.004 0.071 1.533 1.031 1.533 1.031 0.892 1.529 2.339 1.087 2.91 0.831 0.090-0.646 0.349-1.087 0.635-1.337-2.221-0.253-4.556-1.11-4.556-4.942 0-1.092 0.391-1.984 1.030-2.684-0.104-0.252-0.446-1.269 0.097-2.646 0 0 0.84-0.269 2.751 1.025 0.798-0.222 1.653-0.333 2.503-0.337 0.85 0.004 1.706 0.115 2.505 0.337 1.909-1.294 2.747-1.025 2.747-1.025 0.544 1.378 0.202 2.395 0.098 2.646 0.641 0.7 1.029 1.592 1.029 2.684 0 3.841-2.339 4.687-4.566 4.934 0.359 0.31 0.678 0.919 0.678 1.852 0 1.338-0.012 2.415-0.012 2.744 0 0.266 0.18 0.578 0.687 0.48 3.971-1.324 6.833-5.071 6.833-9.488 0-5.523-4.477-10-10-10z"></path>
+  </symbol>
+  <symbol id="svg-nested-list" viewBox="0 0 37 32">
+    <path d="M0 2.286c0-1.262 1.023-2.286 2.286-2.286s2.286 1.023 2.286 2.286c0 1.262-1.023 2.286-2.286 2.286s-2.286-1.023-2.286-2.286zM9.143 0h27.429v4.571h-27.429zM9.143 11.429c0-1.262 1.023-2.286 2.286-2.286s2.286 1.023 2.286 2.286c0 1.262-1.023 2.286-2.286 2.286s-2.286-1.023-2.286-2.286zM18.286 9.143h18.286v4.571h-18.286zM9.143 29.714c0-1.262 1.023-2.286 2.286-2.286s2.286 1.023 2.286 2.286c0 1.262-1.023 2.286-2.286 2.286s-2.286-1.023-2.286-2.286zM18.286 27.429h18.286v4.571h-18.286zM18.286 20.571c0-1.262 1.023-2.286 2.286-2.286s2.286 1.023 2.286 2.286c0 1.262-1.023 2.286-2.286 2.286s-2.286-1.023-2.286-2.286zM27.429 18.286h9.143v4.571h-9.143z"></path>
+  </symbol>
+  <symbol id="spec-up-icon-bars" viewBox="0 0 24 24">
+    <rect x="3" y="5" width="18" height="2" rx="1" fill="currentColor"></rect>
+    <rect x="3" y="11" width="18" height="2" rx="1" fill="currentColor"></rect>
+    <rect x="3" y="17" width="18" height="2" rx="1" fill="currentColor"></rect>
+  </symbol>
+  <symbol id="spec-up-icon-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></circle>
+    <path d="M16 16l4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+  </symbol>
+  <symbol id="spec-up-icon-sun" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"></circle>
+    <path d="M12 2.5v2.5M12 19v2.5M4.5 12H2m20 0h-2.5M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M18.4 5.6l-1.8 1.8M7.4 16.6l-1.8 1.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+  </symbol>
+  <symbol id="spec-up-icon-moon" viewBox="0 0 24 24">
+    <path d="M19.5 14.25A8.25 8.25 0 0 1 9.75 4.5a8.27 8.27 0 0 0 4.5 15.18 8.2 8.2 0 0 0 5.25-1.88z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
+  </symbol>
+  <symbol id="spec-up-icon-circle-info" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"></circle>
+    <circle cx="12" cy="8" r="1.25" fill="currentColor"></circle>
+    <path d="M12 11v5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+  </symbol>
+  <symbol id="spec-up-icon-circle-exclamation" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"></circle>
+    <path d="M12 7v6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+    <circle cx="12" cy="17" r="1.25" fill="currentColor"></circle>
+  </symbol>
+  <symbol id="spec-up-icon-triangle-exclamation" viewBox="0 0 24 24">
+    <path d="M12 3.5l9 16a1 1 0 0 1-.87 1.5H3.87A1 1 0 0 1 3 19.5l9-16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
+    <path d="M12 9v5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+    <circle cx="12" cy="17.25" r="1.1" fill="currentColor"></circle>
+  </symbol>
+  <symbol id="spec-up-icon-circle-check" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"></circle>
+    <path d="M8 12.5l2.5 2.5 5.5-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+  </symbol>
+</svg>
+
+
+        <wa-page class="spec-up-shell" mobile-breakpoint="1080" disable-navigation-toggle>
+
+          <header slot="header" id="app_header">
+            <div class="spec-up-brand">
+              <wa-button data-toggle-nav size="small" appearance="plain" variant="neutral" class="spec-up-nav-toggle" aria-label="Open table of contents">
+                <wa-icon library="spec-up" name="bars"></wa-icon>
+              </wa-button>
+              <span class="spec-up-brand-mark spec-up-brand-mark--placeholder" aria-hidden="true">SU</span>
+              <div class="spec-up-brand-copy">
+                <strong>did:vh on VH Log (Example Extension)</strong>
+              </div>
+            </div>
+            
+      <div class="spec-up-header-actions">
+        <wa-dropdown id="spec_up_theme_selector" class="spec-up-theme-selector color-scheme-selector" size="small" placement="bottom-start">
+          <wa-button
+            slot="trigger"
+            id="color-scheme-selector-trigger"
+            class="spec-up-theme-selector__trigger"
+            appearance="plain"
+            aria-label="Color theme"
+            variant="neutral"
+            size="small"
+          >
+            <wa-icon library="spec-up" name="sun" class="icon-embiggen only-light" aria-hidden="true"></wa-icon>
+            <wa-icon library="spec-up" name="moon" class="icon-embiggen only-dark" aria-hidden="true"></wa-icon>
+          </wa-button>
+          <wa-dropdown-item value="light">
+            <wa-icon library="spec-up" slot="icon" name="sun" class="icon-embiggen" aria-hidden="true"></wa-icon>
+            Light
+          </wa-dropdown-item>
+          <wa-dropdown-item value="dark">
+            <wa-icon library="spec-up" slot="icon" name="moon" class="icon-embiggen" aria-hidden="true"></wa-icon>
+            Dark
+          </wa-dropdown-item>
+          <wa-divider></wa-divider>
+          <wa-dropdown-item value="auto">
+            <wa-icon library="spec-up" slot="icon" name="sun" class="only-light icon-embiggen" aria-hidden="true"></wa-icon>
+            <wa-icon library="spec-up" slot="icon" name="moon" class="only-dark icon-embiggen" aria-hidden="true"></wa-icon>
+            System
+          </wa-dropdown-item>
+        </wa-dropdown>
+        
+        <wa-button class="spec-up-issues-trigger" size="small" appearance="outlined" variant="neutral" data-drawer="open repo_issues_drawer">
+          <wa-icon library="spec-up" name="github"></wa-icon>
+          Issues
+        </wa-button>
+    
+      </div>
+  
+          </header>
+
+          <div slot="navigation-header" class="spec-up-navigation-title">
+            <strong>did:vh on VH Log (Example Extension)</strong>
+          </div>
+
+          <nav id="toc" slot="navigation" aria-label="Table of contents">
+            <ul class="toc"><li><a href="#abstract">Abstract</a></li><li><a href="#didvh-did-method-specification">`did:vh` DID Method Specification</a><ul><li><a href="#conformance">Conformance</a></li><li><a href="#relationship-to-vh-log">Relationship to VH Log</a></li><li><a href="#relationship-to-didwebvh">Relationship to `did:webvh`</a></li><li><a href="#target-system">Target System</a></li><li><a href="#method-name">Method Name</a></li><li><a href="#method-specific-identifier">Method-Specific Identifier</a></li><li><a href="#the-did-log">The DID Log</a></li><li><a href="#the-method-parameter">The `method` Parameter</a></li><li><a href="#did-method-operations">DID Method Operations</a><ul><li><a href="#create-register">Create (Register)</a></li><li><a href="#read-resolve">Read (Resolve)</a></li><li><a href="#update-rotate">Update (Rotate)</a></li><li><a href="#deactivate-revoke">Deactivate (Revoke)</a></li></ul></li><li><a href="#sourcing-the-did-log">Sourcing the DID Log</a><ul><li><a href="#log-freshness-and-duplicity">Log Freshness and Duplicity</a></li></ul></li><li><a href="#watchers">Watchers</a></li><li><a href="#relationship-to-didscid">Relationship to `did:scid`</a></li></ul></li><li><a href="#security-and-privacy-considerations">Security and Privacy Considerations</a><ul><li><a href="#no-authoritative-location">No Authoritative Location</a></li><li><a href="#client-supplied-references">Client-Supplied References</a></li><li><a href="#privacy">Privacy</a></li></ul></li><li><a href="#definitions">Definitions</a></li><li><a href="#references">References</a></li><li><a href="#didvh-example-changelog">`did:vh` Example Changelog</a></li></ul>
+          </nav>
+
+          <main class="spec-up-main">
+            <article id="content">
+              <h1 id="the-didvh-did-method-on-vh-logbrv10-example-extension"><span class="spec-up-heading-text">The <code>did:vh</code> DID Method on VH Log<br>v1.0 / Example Extension</span><a class="toc-anchor" href="#the-didvh-did-method-on-vh-logbrv10-example-extension">§</a></h1>
+<p><strong>Specification Status:</strong> Example <a class="term-reference" href="#term:extension">extension</a> of <a path-0=".." path-1="next" path-2="" href="../../next/">VH Log</a>. Not a
+normative specification.</p>
+<p><strong>Specification Version:</strong> v1.0 (see <a href="#didvh-example-changelog">Changelog</a>)</p>
+<p><strong>Source of Latest Draft:</strong>
+<a path-0="github.com" path-1="decentralized-identity" path-2="vhlog" path-3="tree" path-4="main" path-5="examples" path-6="didvh" href="https://github.com/decentralized-identity/vhlog/tree/main/examples/didvh">https://github.com/decentralized-identity/vhlog/tree/main/examples/didvh</a></p>
+<dl>
+<dt><strong>Editors:</strong></dt>
+<dd><a path-0="github.com" path-1="swcurran" href="https://github.com/swcurran">Stephen Curran</a></dd>
+<dt><strong>Participate:</strong></dt>
+<dd><a path-0="github.com" path-1="decentralized-identity" path-2="vhlog" href="https://github.com/decentralized-identity/vhlog">GitHub repo</a></dd>
+<dd><a path-0="github.com" path-1="decentralized-identity" path-2="vhlog" path-3="issues" href="https://github.com/decentralized-identity/vhlog/issues">File a bug</a></dd>
+<dt><strong>Related Specifications:</strong></dt>
+<dd><a path-0=".." path-1="next" path-2="" href="../../next/">VH Log</a> — the base specification this example builds on.</dd>
+<dd><a path-0="identity.foundation" path-1="didvh" path-2="" href="https://identity.foundation/didvh/">did:vh</a> — the standalone <code>did:vh</code> specification, which
+defines the same DID method without building on VH Log.</dd>
+<dd><a path-0="identity.foundation" path-1="didwebvh" path-2="" href="https://identity.foundation/didwebvh/">did:webvh</a> — the web-located DID method from which VH
+Log and <code>did:vh</code> are derived.</dd>
+<dt><strong>Other Example Extensions:</strong></dt>
+<dd><a path-0="whois-vh" path-1="" href="../whois-vh/">whois-vh</a> — verifiable credentials about a DID, published as a log.</dd>
+<dd><a path-0="doc-vh" path-1="" href="../doc-vh/">doc-vh</a> — the published versions of a document.</dd>
+</dl>
+<hr>
+<h2 id="abstract"><span class="spec-up-heading-text">Abstract</span><a class="toc-anchor" href="#abstract">§</a></h2>
+<p>DID + Verifiable History (<code>did:vh</code>) is a DID method that gives a
+Decentralized Identifier (DID) a cryptographically verifiable history without
+tying it to any location. A <code>did:vh</code> DID is simply</p>
+<div class="spec-up-code-block-wrapper"><pre class="language-text spec-up-code-block"><code class="language-text" id="spec-up-code-copy-target-1">did:vh:&lt;SCID&gt;
+</code></pre><wa-copy-button class="spec-up-code-copy-button" from="spec-up-code-copy-target-1" copy-label="Copy" success-label="Copied" error-label="Copy failed"></wa-copy-button></div>
+<p>where <code>&lt;SCID&gt;</code> is the <a class="term-reference" href="#term:scid">SCID</a> of the DID’s <a class="term-reference" href="#term:did-log">DID Log</a>.</p>
+<p>This document defines <code>did:vh</code> as an <a class="term-reference" href="#term:extension">extension</a> of the Verifiable History
+Log (VH Log) [<a class="spec-reference" href="#ref:VHLOG">VHLOG</a>]. VH Log defines the log: its entries, the
+<a class="term-reference" href="#term:scid">SCID</a>, the entry hash chain, key authorization, post-quantum proofs,
+<a class="term-reference" href="#term:witnesses">witnesses</a>, <a class="term-reference" href="#term:watchers">watchers</a>, the heartbeat, deactivation and how a log
+is verified. This document defines only what makes the log a DID method: the
+DID syntax, the <a class="term-reference" href="#term:diddoc">DIDDoc</a> as the versioned object, the DID Resolution
+interface through which a client passes the <a class="term-reference" href="#term:did-log">DID Log</a> to a
+<a class="term-reference" href="#term:did-resolver">DID resolver</a>, DID URLs, and how a client sources the log, since the DID
+says nothing about where it is kept.</p>
+<p>It is an example, showing how small a DID method can be when it builds on VH Log.
+The <a path-0="identity.foundation" path-1="didvh" path-2="" href="https://identity.foundation/didvh/">standalone <code>did:vh</code> specification</a>
+defines the same method in full, without reference to VH Log. A <code>did:vh</code> DID,
+its <a class="term-reference" href="#term:did-log">DID Log</a> and the result of resolving it are the same under both
+documents.</p>
+<wa-callout id="note-1" class="spec-up-notice spec-up-notice--note" variant="brand" appearance="filled-outlined"><wa-icon library="spec-up" slot="icon" name="circle-info" label="note"></wa-icon><div class="spec-up-notice-heading"><a class="notice-link" href="#note-1">NOTE</a></div><p>This example tracks the draft <code>did:vh</code> v1.0, which includes the post-quantum
+proofs, the <code>heartbeat</code> <a class="term-reference" href="#term:parameter">parameter</a> and the optional <code>state</code> of VH Log.</p>
+</wa-callout>
+<h2 id="didvh-did-method-specification"><span class="spec-up-heading-text"><code>did:vh</code> DID Method Specification</span><a class="toc-anchor" href="#didvh-did-method-specification">§</a></h2>
+<h3 id="conformance"><span class="spec-up-heading-text">Conformance</span><a class="toc-anchor" href="#conformance">§</a></h3>
+<p>As well as sections marked as non-normative, all examples and notes in this
+specification are non-normative. Everything else in this specification is
+normative.</p>
+<p>The key words <strong>MAY</strong>, <strong>MUST</strong>, <strong>MUST NOT</strong>, <strong>NOT REQUIRED</strong>,
+<strong>RECOMMENDED</strong>, <strong>REQUIRED</strong>, <strong>SHOULD</strong>, and <strong>SHOULD NOT</strong> in this
+specification are to be interpreted as described in BCP 14 [<a class="spec-reference" href="#ref:RFC2119">RFC2119</a>]
+[<a class="spec-reference" href="#ref:RFC8174">RFC8174</a>] when, and only when, they appear in all capitals, as shown
+here.</p>
+<p>A <code>did:vh</code> <a class="term-reference" href="#term:did-log">DID Log</a> <strong>MUST</strong> be created, updated and verified as defined
+in VH Log [<a class="spec-reference" href="#ref:VHLOG">VHLOG</a>], together with the additional rules in this
+specification. A <a class="term-reference" href="#term:did-resolver">DID resolver</a> <strong>MUST</strong> implement VH Log as a <a path-0=".." path-1="next" path-2="#term:log-verifier" href="../../next/#term:log-verifier">Log
+Verifier</a>.</p>
+<h3 id="relationship-to-vh-log"><span class="spec-up-heading-text">Relationship to VH Log</span><a class="toc-anchor" href="#relationship-to-vh-log">§</a></h3>
+<p>VH Log requires an <a class="term-reference" href="#term:extension">extension</a> to define six things (<a path-0=".." path-1="next" path-2="#what-an-extension-defines" href="../../next/#what-an-extension-defines">What an Extension
+Defines</a>). <code>did:vh</code> defines them as
+follows:</p>
+<table>
+<thead>
+<tr>
+<th>VH Log requires</th>
+<th><code>did:vh</code> defines</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The <a class="term-reference" href="#term:state">state</a> object</td>
+<td>A <a class="term-reference" href="#term:diddoc">DIDDoc</a> whose <code>id</code> is the DID. See <a href="#the-did-log">The DID Log</a>.</td>
+</tr>
+<tr>
+<td>The log identifier</td>
+<td>The DID, <code>did:vh:&lt;SCID&gt;</code>. See <a href="#method-specific-identifier">Method-Specific Identifier</a>.</td>
+</tr>
+<tr>
+<td>Obtaining the log</td>
+<td>The client passes the log, or a reference to it, in <a href="#didvh-resolution-options">resolution options</a>.</td>
+</tr>
+<tr>
+<td>The specification version parameter</td>
+<td><code>method</code>, with values such as <code>did:vh:1.0</code>. See <a href="#the-method-parameter">The <code>method</code> Parameter</a>.</td>
+</tr>
+<tr>
+<td>The read interface</td>
+<td>DID Resolution [<a class="spec-reference" href="#ref:DID-RESOLUTION">DID-RESOLUTION</a>]. See <a href="#read-resolve">Read (Resolve)</a>.</td>
+</tr>
+<tr>
+<td>The result for a deactivated log</td>
+<td>No <a class="term-reference" href="#term:diddoc">DIDDoc</a> is returned. See <a href="#deactivate-revoke">Deactivate (Revoke)</a>.</td>
+</tr>
+</tbody>
+</table>
+<p>It also uses some of the things VH Log permits an <a class="term-reference" href="#term:extension">extension</a> to define:
+the file names <code>did.jsonl</code> and <code>did-witness.json</code>, resolution options and result
+items of its own, references to log resources, and its own terms. <code>did:vh</code> does
+not define a combined result, larger size limits, additional algorithms or
+additional <a class="term-reference" href="#term:parameters">parameters</a>.</p>
+<p><code>did:vh</code> uses the following terms in place of those of VH Log:</p>
+<table>
+<thead>
+<tr>
+<th>VH Log term</th>
+<th><code>did:vh</code> term</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a path-0=".." path-1="next" path-2="#term:log-controller" href="../../next/#term:log-controller">Log Controller</a></td>
+<td><a class="term-reference" href="#term:did-controller">DID Controller</a></td>
+</tr>
+<tr>
+<td><a path-0=".." path-1="next" path-2="#term:log-verifier" href="../../next/#term:log-verifier">Log Verifier</a></td>
+<td><a class="term-reference" href="#term:did-resolver">DID resolver</a></td>
+</tr>
+<tr>
+<td><a path-0=".." path-1="next" path-2="#term:log" href="../../next/#term:log">log</a></td>
+<td><a class="term-reference" href="#term:did-log">DID Log</a></td>
+</tr>
+<tr>
+<td><a path-0=".." path-1="next" path-2="#read-and-verify" href="../../next/#read-and-verify">Read and Verify</a></td>
+<td>resolve</td>
+</tr>
+<tr>
+<td><a path-0=".." path-1="next" path-2="#read-options" href="../../next/#read-options">Read Options</a></td>
+<td>resolution options</td>
+</tr>
+<tr>
+<td><a path-0=".." path-1="next" path-2="#read-result" href="../../next/#read-result">Read Result</a></td>
+<td>DID Resolution Metadata and DID Document Metadata</td>
+</tr>
+<tr>
+<td><a path-0=".." path-1="next" path-2="#error-conditions" href="../../next/#error-conditions"><code>invalidLog</code></a></td>
+<td><code>invalidDid</code></td>
+</tr>
+<tr>
+<td><code>includeLog</code> read option</td>
+<td><code>includeDidLog</code> resolution option</td>
+</tr>
+<tr>
+<td><code>log</code> and <code>witnessProofs</code> result items</td>
+<td><code>didLog</code> and <code>didWitness</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="relationship-to-didwebvh"><span class="spec-up-heading-text">Relationship to <code>did:webvh</code></span><a class="toc-anchor" href="#relationship-to-didwebvh">§</a></h3>
+<p><code>did:vh</code> is derived from the <code>did:webvh</code> DID method [<a class="spec-reference" href="#ref:DIDWEBVH">DIDWEBVH</a>], whose log
+mechanism VH Log generalises. The differences are:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th><code>did:webvh</code></th>
+<th><code>did:vh</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DID</td>
+<td><code>did:webvh:&lt;SCID&gt;:&lt;domain&gt;[:&lt;path&gt;]</code></td>
+<td><code>did:vh:&lt;SCID&gt;</code></td>
+</tr>
+<tr>
+<td>Locating the <a class="term-reference" href="#term:did-log">DID Log</a></td>
+<td>DID-to-HTTPS transformation</td>
+<td>Passed to the <a class="term-reference" href="#term:did-resolver">DID resolver</a> in <a href="#didvh-resolution-options">resolution options</a>, after the client <a href="#sourcing-the-did-log">sources it</a></td>
+</tr>
+<tr>
+<td><code>method</code> values</td>
+<td><code>did:webvh:1.0</code>, <code>did:webvh:2.0</code> (draft)</td>
+<td><code>did:vh:1.0</code></td>
+</tr>
+<tr>
+<td><code>portable</code> parameter</td>
+<td>Optional</td>
+<td>Not used — the DID never changes</td>
+</tr>
+<tr>
+<td>Parallel <code>did:web</code></td>
+<td>Optional</td>
+<td>Not applicable</td>
+</tr>
+</tbody>
+</table>
+<p>Implementations of <code>did:webvh</code> can support <code>did:vh</code> by replacing the
+DID-to-HTTPS transformation with the <a href="#didvh-resolution-options">resolution
+options</a> defined here and dropping the features that
+depend on a web location.</p>
+<h3 id="target-system"><span class="spec-up-heading-text">Target System</span><a class="toc-anchor" href="#target-system">§</a></h3>
+<p><code>did:vh</code> does not have a single target system. A <a class="term-reference" href="#term:did-log">DID Log</a> can be held by
+any system that can store and return a file: a web server, a <a class="term-reference" href="#term:watcher">watcher</a>, a
+database or registry, a distributed ledger, or the wallets of the parties that use
+the DID. The <a class="term-reference" href="#term:scid">SCID</a> and the verifiable history make the <a class="term-reference" href="#term:did-log">DID Log</a>
+verifiable no matter which of those systems it was obtained from.</p>
+<h3 id="method-name"><span class="spec-up-heading-text">Method Name</span><a class="toc-anchor" href="#method-name">§</a></h3>
+<p>The namestring that identifies this DID method is: <code>vh</code>. A DID that uses this
+method <strong>MUST</strong> begin with the prefix <code>did:vh:</code>. Per the DID specification, the
+prefix <strong>MUST</strong> be in lowercase.</p>
+<h3 id="method-specific-identifier"><span class="spec-up-heading-text">Method-Specific Identifier</span><a class="toc-anchor" href="#method-specific-identifier">§</a></h3>
+<p>Every <code>did:vh</code> DID <strong>MUST</strong> conform to the DID Syntax ABNF Rules in
+[<a class="spec-reference" href="#ref:DID-CORE">DID-CORE</a>] Section 3.1. The <code>did:vh</code> method-specific identifier is the
+<a class="term-reference" href="#term:scid">SCID</a> of the <a class="term-reference" href="#term:did-log">DID Log</a>, and nothing else. It is the log identifier,
+as VH Log uses the term.</p>
+<p>A <code>did:vh</code> DID <strong>MUST</strong> conform to the following ABNF [<a class="spec-reference" href="#ref:RFC5234">RFC5234</a>]:</p>
+<div class="spec-up-code-block-wrapper"><pre class="language-abnf spec-up-code-block"><code class="language-abnf" id="spec-up-code-copy-target-2"><span class="token definition keyword">vh-did</span>      <span class="token operator">=</span> <span class="token string">"did:vh:"</span> <span class="token rule">scid</span>
+<span class="token definition keyword">scid</span>        <span class="token operator">=</span> <span class="token repetition operator">46</span><span class="token rule">base58-char</span>
+<span class="token definition keyword">base58-char</span> <span class="token operator">=</span> <span class="token range number">%x31-39</span> <span class="token operator">/</span> <span class="token range number">%x41-48</span> <span class="token operator">/</span> <span class="token range number">%x4A-4E</span> <span class="token operator">/</span> <span class="token range number">%x50-5A</span> <span class="token operator">/</span> <span class="token range number">%x61-6B</span> <span class="token operator">/</span> <span class="token range number">%x6D-7A</span>
+              <span class="token comment">; the base58btc alphabet: 1-9, A-Z except I and O,</span>
+              <span class="token comment">; a-z except l</span>
+</code></pre><wa-copy-button class="spec-up-code-copy-button" from="spec-up-code-copy-target-2" copy-label="Copy" success-label="Copied" error-label="Copy failed"></wa-copy-button></div>
+<p>The <code>scid</code> production is the base58btc-encoded SHA-256 multihash defined in
+<a path-0=".." path-1="next" path-2="#scid-generation-and-verification" href="../../next/#scid-generation-and-verification">SCID Generation and Verification</a>.
+It is case-sensitive: two <code>did:vh</code> DIDs are the same DID if and only if they are
+identical character for character. The <code>{SCID}</code> placeholder used during creation
+is not a conforming <code>scid</code>.</p>
+<p>A <code>did:vh</code> DID URL <strong>MUST</strong> conform to the DID URL Syntax ABNF Rules in
+[<a class="spec-reference" href="#ref:DID-CORE">DID-CORE</a>] Section 3.2, and its contained DID <strong>MUST</strong> conform to the rule
+above. <code>did:vh</code> defines the DID URL query parameters described in <a href="#reading-didvh-did-urls">Reading
+<code>did:vh</code> DID URLs</a>.</p>
+<wa-callout id="example-1" class="spec-up-notice spec-up-notice--example" variant="neutral" appearance="filled-outlined"><div class="spec-up-notice-heading"><a class="notice-link" href="#example-1">EXAMPLE</a></div><p>A <code>did:vh</code> DID, and DID URLs using the <code>src</code> and <code>versionNumber</code> query parameters,
+and a fragment:</p>
+<div class="spec-up-code-block-wrapper"><pre class="language-text spec-up-code-block"><code class="language-text" id="spec-up-code-copy-target-3">did:vh:QmfGEUAcMpzo25kF2Rhn8L5FAXysfGnkzjwdKoNPi615XQ
+did:vh:QmfGEUAcMpzo25kF2Rhn8L5FAXysfGnkzjwdKoNPi615XQ?src=https://example.com/dids/issuer
+did:vh:QmfGEUAcMpzo25kF2Rhn8L5FAXysfGnkzjwdKoNPi615XQ?versionNumber=3
+did:vh:QmfGEUAcMpzo25kF2Rhn8L5FAXysfGnkzjwdKoNPi615XQ#key-1
+</code></pre><wa-copy-button class="spec-up-code-copy-button" from="spec-up-code-copy-target-3" copy-label="Copy" success-label="Copied" error-label="Copy failed"></wa-copy-button></div>
+</wa-callout>
+<wa-callout id="warning-1" class="spec-up-notice spec-up-notice--warning" variant="warning" appearance="filled-outlined"><wa-icon library="spec-up" slot="icon" name="triangle-exclamation" label="warning"></wa-icon><div class="spec-up-notice-heading"><a class="notice-link" href="#warning-1">WARNING</a></div><p>Verifying a <code>did:vh</code> DID ensures cryptographic validity, but that does not imbue
+“trust” in the identifier itself. Trust in a <code>did:vh</code> DID comes from external
+sources, such as verifiable credentials issued by trusted parties or trust
+registries.</p>
+</wa-callout>
+<h3 id="the-did-log"><span class="spec-up-heading-text">The DID Log</span><a class="toc-anchor" href="#the-did-log">§</a></h3>
+<p>A <code>did:vh</code> <a class="term-reference" href="#term:did-log">DID Log</a> is a VH Log log, with the following additional rules:</p>
+<ol>
+<li>The <code>state</code> of each <a class="term-reference" href="#term:log-entry">log entry</a> that has one <strong>MUST</strong> be a
+<a class="term-reference" href="#term:diddoc">DIDDoc</a>. Its top-level <code>id</code> <strong>MUST</strong> be exactly <code>did:vh:</code> followed by
+the <code>scid</code> <a class="term-reference" href="#term:parameter">parameter</a> of the first entry. It <strong>MUST NOT</strong> contain a DID
+URL path, query or fragment. An entry that does not meet this rule fails
+verification, as a <code>state</code> that does not pass the checks of the
+<a class="term-reference" href="#term:extension">extension</a> (<a path-0=".." path-1="next" path-2="#processing-the-log" href="../../next/#processing-the-log">Processing the Log</a>, step
+6).</li>
+<li>Other <a class="term-reference" href="#term:diddoc">DIDDoc</a> checks <strong>SHOULD</strong> be performed when the
+<a class="term-reference" href="#term:diddoc">DIDDoc</a> is created or updated.</li>
+<li>When stored as a file, the log file <strong>SHOULD</strong> be named <code>did.jsonl</code>, and
+the <a path-0=".." path-1="next" path-2="#the-witness-proofs-file" href="../../next/#the-witness-proofs-file">witness proofs file</a>
+<code>did-witness.json</code>. They <strong>MUST</strong> have those names at a location named by a
+<a href="#the-src-did-url-parameter"><code>src</code> DID URL parameter</a>.</li>
+<li><code>did:vh</code> uses the size limits of VH Log (<a path-0=".." path-1="next" path-2="#the-vh-log-file" href="../../next/#the-vh-log-file">The VH Log
+File</a>).</li>
+</ol>
+<p>As VH Log permits, an entry after the first can leave out <code>state</code>. The
+<a class="term-reference" href="#term:diddoc">DIDDoc</a> of that version is then the same as that of the previous one.</p>
+<p><a id="note-did-scid-vh-diddoc-id"></a></p>
+<wa-callout id="note-2" class="spec-up-notice spec-up-notice--note" variant="brand" appearance="filled-outlined"><wa-icon library="spec-up" slot="icon" name="circle-info" label="note"></wa-icon><div class="spec-up-notice-heading"><a class="notice-link" href="#note-2">NOTE</a></div><p><strong>Future use by <code>did:scid:vh</code>.</strong> The <code>id</code> of every <a class="term-reference" href="#term:diddoc">DIDDoc</a> in the
+<a class="term-reference" href="#term:did-log">DID Log</a> is the <code>did:vh</code> DID. If <code>did:scid:vh</code> evolves to use the
+<code>did:vh</code> format (see <a href="#relationship-to-didscid">Relationship to <code>did:scid</code></a>), the
+<code>id</code> of each <a class="term-reference" href="#term:diddoc">DIDDoc</a> in a <code>did:scid:vh</code> log would be the <code>did:scid:vh</code>
+DID. A later version of <code>did:vh</code> is expected to define that case.</p>
+</wa-callout>
+<wa-callout id="example-2" class="spec-up-notice spec-up-notice--example" variant="neutral" appearance="filled-outlined"><div class="spec-up-notice-heading"><a class="notice-link" href="#example-2">EXAMPLE</a></div><p><strong>Examples of log entries that fail verification under <code>did:vh</code>, but not under VH
+Log alone.</strong> The <a path-0=".." path-1="next" path-2="#the-vh-log-file" href="../../next/#the-vh-log-file">VH Log File</a> has examples of
+entries that fail under any <a class="term-reference" href="#term:extension">extension</a>.</p>
+<ol>
+<li><strong><code>state.id</code> is not the DID.</strong> The first entry has <code>parameters.scid: "Qm111..."</code>, and an entry has <code>state.id: "did:vh:Qm222..."</code>,
+<code>"did:vh:Qm111...?src=https://example.com"</code> or
+<code>"did:webvh:Qm111...:example.com"</code>.</li>
+<li><strong><code>portable</code> parameter present.</strong> An entry includes <code>"portable": true</code>.
+<code>portable</code> is not a <code>did:vh</code> <a class="term-reference" href="#term:parameter">parameter</a>.</li>
+<li><strong><code>specVersion</code> present.</strong> An entry includes <code>"specVersion": "vh-log:1.0"</code>.
+<code>did:vh</code> designates <code>method</code> as its specification version parameter.</li>
+<li><strong>Malformed <code>method</code> value.</strong> The first entry has <code>parameters.method: "did:vh:1.0-rc1"</code>, <code>"did:vh:01.0"</code>, <code>"did:webvh:1.0"</code> or <code>"vh-log:1.0"</code>.</li>
+</ol>
+</wa-callout>
+<h3 id="the-method-parameter"><span class="spec-up-heading-text">The <code>method</code> Parameter</span><a class="toc-anchor" href="#the-method-parameter">§</a></h3>
+<p><code>did:vh</code> designates <code>method</code> as its <a path-0=".." path-1="next" path-2="#the-specification-version-parameter" href="../../next/#the-specification-version-parameter">specification version
+parameter</a>, in place of
+<code>specVersion</code>. All the rules VH Log defines for <code>specVersion</code> apply to <code>method</code>,
+with values that begin with <code>did:vh:</code> in place of <code>vh-log:</code>.</p>
+<p>The acceptable values are:</p>
+<ul>
+<li><code>did:vh:1.0</code> — implies VH Log specification version <code>vh-log:1.0</code>. The
+permitted hash algorithms and <a class="term-reference" href="#term:data-integrity">Data Integrity</a> cryptosuites are exactly
+those of <code>vh-log:1.0</code>.</li>
+</ul>
+<p><code>did:vh</code> defines no other <a class="term-reference" href="#term:parameters">parameters</a>. An entry whose <code>parameters</code>
+include a property VH Log does not define, such as the <code>did:webvh</code> <code>portable</code>
+parameter, fails verification, as defined in <a path-0=".." path-1="next" path-2="#extension-defined-parameters" href="../../next/#extension-defined-parameters">Extension-defined
+Parameters</a>.</p>
+<wa-callout id="example-3" class="spec-up-notice spec-up-notice--example" variant="neutral" appearance="filled-outlined"><div class="spec-up-notice-heading"><a class="notice-link" href="#example-3">EXAMPLE</a></div><p>The <code>parameters</code> of the first entry of a <code>did:vh</code> <a class="term-reference" href="#term:did-log">DID Log</a>:</p>
+<div class="spec-up-code-block-wrapper"><pre class="language-json spec-up-code-block"><code class="language-json" id="spec-up-code-copy-target-4"><span class="token punctuation">{</span>
+  <span class="token property">"method"</span><span class="token operator">:</span> <span class="token string">"did:vh:1.0"</span><span class="token punctuation">,</span>
+  <span class="token property">"scid"</span><span class="token operator">:</span> <span class="token string">"{SCID}"</span><span class="token punctuation">,</span>
+  <span class="token property">"nextKeyHashes"</span><span class="token operator">:</span> <span class="token punctuation">[</span>
+    <span class="token string">"QmZreDcjvWEpyRFznQeExWNCsvMLk5i59AcRJJuQC8UodJ"</span>
+  <span class="token punctuation">]</span>
+<span class="token punctuation">}</span>
+</code></pre><wa-copy-button class="spec-up-code-copy-button" from="spec-up-code-copy-target-4" copy-label="Copy" success-label="Copied" error-label="Copy failed"></wa-copy-button></div>
+</wa-callout>
+<h3 id="did-method-operations"><span class="spec-up-heading-text">DID Method Operations</span><a class="toc-anchor" href="#did-method-operations">§</a></h3>
+<h4 id="create-register"><span class="spec-up-heading-text">Create (Register)</span><a class="toc-anchor" href="#create-register">§</a></h4>
+<p>A <code>did:vh</code> DID is created as defined in <a path-0=".." path-1="next" path-2="#create" href="../../next/#create">Create</a>, with the
+following choices:</p>
+<ol>
+<li><strong>The log identifier</strong> is the literal string <code>did:vh:{SCID}</code>. Unlike
+<code>did:webvh</code>, no domain name or path follows the placeholder: the location
+where the <a class="term-reference" href="#term:did-log">DID Log</a> will be kept is not part of the DID.</li>
+<li><strong>The authorization keys</strong> that sign entries <strong>SHOULD NOT</strong> also be used in
+the <a class="term-reference" href="#term:diddoc">DIDDoc</a>. A key that authorizes updates stops being usable once a
+new <code>nextKeyHashes</code> that does not list it takes effect, and publishing it in
+the <a class="term-reference" href="#term:diddoc">DIDDoc</a> exposes it to the <a path-0=".." path-1="next" path-2="#post-quantum-attacks" href="../../next/#post-quantum-attacks">post-quantum
+attacks</a> that committing to the next keys by
+hash otherwise mitigates.</li>
+<li><strong>The initial <a class="term-reference" href="#term:state">state</a> object</strong> is the initial <a class="term-reference" href="#term:diddoc">DIDDoc</a>. Its <code>id</code>
+<strong>MUST</strong> be <code>did:vh:{SCID}</code>, and every other absolute reference to the DID in
+it <strong>MUST</strong> use the same form with the placeholder (for example,
+<code>did:vh:{SCID}#key-1</code>).</li>
+<li><strong>Publishing</strong> the log means making it available through the
+<a class="term-reference" href="#term:did-log-sources">DID Log sources</a> that the parties who will resolve the DID will use:
+giving it to a peer, sending it to <a class="term-reference" href="#term:watchers">watchers</a>, publishing it at one or
+more web locations, or storing it where the ecosystem expects to find it. A
+<a class="term-reference" href="#term:did-controller">DID Controller</a> <strong>MUST</strong> make the log available through at least one
+source that those parties can use. See <a href="#sourcing-the-did-log">Sourcing the DID
+Log</a>.</li>
+</ol>
+<h4 id="read-resolve"><span class="spec-up-heading-text">Read (Resolve)</span><a class="toc-anchor" href="#read-resolve">§</a></h4>
+<p>A <code>did:vh</code> <a class="term-reference" href="#term:did-resolver">DID resolver</a> implements the <code>resolve</code> function defined in
+[<a class="spec-reference" href="#ref:DID-RESOLUTION">DID-RESOLUTION</a>]:</p>
+<div class="spec-up-code-block-wrapper"><pre class="language-text spec-up-code-block"><code class="language-text" id="spec-up-code-copy-target-5">resolve(did, resolutionOptions) →
+   « didResolutionMetadata, didDocument, didDocumentMetadata »
+</code></pre><wa-copy-button class="spec-up-code-copy-button" from="spec-up-code-copy-target-5" copy-label="Copy" success-label="Copied" error-label="Copy failed"></wa-copy-button></div>
+<p>The <code>did</code> input is the DID itself, which says nothing about where the
+<a class="term-reference" href="#term:did-log">DID Log</a> is. The client therefore passes the <a class="term-reference" href="#term:did-log">DID Log</a>, and the
+witness proofs file if <a class="term-reference" href="#term:witnesses">witnesses</a> are in use, in <code>resolutionOptions</code>:
+directly, or by reference, in which case the <a class="term-reference" href="#term:did-resolver">DID resolver</a> first retrieves
+the files. The <a class="term-reference" href="#term:did-resolver">DID resolver</a> does not discover the <a class="term-reference" href="#term:did-log">DID Log</a>. How a
+client sources it is described in <a href="#sourcing-the-did-log">Sourcing the DID Log</a>.</p>
+<h5 id="didvh-resolution-options"><span class="spec-up-heading-text"><code>did:vh</code> Resolution Options</span><a class="toc-anchor" href="#didvh-resolution-options">§</a></h5>
+<p>A <code>did:vh</code> <a class="term-reference" href="#term:did-resolver">DID resolver</a> recognises the following options in
+<code>resolutionOptions</code>. Those marked “VH Log” are the <a path-0=".." path-1="next" path-2="#read-options" href="../../next/#read-options">read
+options</a> of VH Log, with the meaning defined there. The
+others are <code>did:vh</code>-specific, and are to be registered in
+[<a class="spec-reference" href="#ref:DID-EXTENSION-RESOLUTION">DID-EXTENSION-RESOLUTION</a>].</p>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Value</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>didLog</code></td>
+<td>String</td>
+<td>The complete <a class="term-reference" href="#term:did-log">DID Log</a>, in <a path-0=".." path-1="next" path-2="#log-file-format" href="../../next/#log-file-format">JSON Lines</a> format.</td>
+</tr>
+<tr>
+<td><code>didWitness</code></td>
+<td>JSON array</td>
+<td>The content of the witness proofs file.</td>
+</tr>
+<tr>
+<td><code>srcLog</code></td>
+<td>String</td>
+<td>A reference to the <a class="term-reference" href="#term:did-log">DID Log</a> file. See <a href="#the-srclog-and-srcwitness-options">The <code>srcLog</code> and <code>srcWitness</code> Options</a>.</td>
+</tr>
+<tr>
+<td><code>srcWitness</code></td>
+<td>String</td>
+<td>A reference to the witness proofs file.</td>
+</tr>
+<tr>
+<td><code>versionId</code>, <code>versionTime</code>, <code>versionNumber</code></td>
+<td>As in VH Log</td>
+<td>VH Log. Select a version. <code>versionId</code> and <code>versionTime</code> are also defined in [<a class="spec-reference" href="#ref:DID-RESOLUTION">DID-RESOLUTION</a>].</td>
+</tr>
+<tr>
+<td><code>checkWatchers</code>, <code>extraWatchers</code>, <code>minCopies</code></td>
+<td>As in VH Log</td>
+<td>VH Log. Compare the log with other copies.</td>
+</tr>
+<tr>
+<td><code>includeDidLog</code></td>
+<td>Boolean</td>
+<td>VH Log <code>includeLog</code>. Return the verified files in the <code>didLog</code> and <code>didWitness</code> <a href="#did-resolution-metadata">metadata</a>.</td>
+</tr>
+</tbody>
+</table>
+<p>The following rules apply to the options, in addition to those of VH Log:</p>
+<ul>
+<li>Exactly one of <code>didLog</code> and <code>srcLog</code> <strong>MUST</strong> be given.</li>
+<li>At most one of <code>didWitness</code> and <code>srcWitness</code> <strong>MAY</strong> be given.</li>
+<li>A <a class="term-reference" href="#term:did-resolver">DID resolver</a> <strong>MUST</strong> support files passed directly. It <strong>MAY</strong>
+decline to retrieve from <code>srcLog</code> and <code>srcWitness</code> references, based on its
+policy, and then <strong>MUST</strong> return the <code>featureNotSupported</code> error.</li>
+<li>A malformed option, or a violation of these rules, <strong>MUST</strong> cause the
+<code>invalidOptions</code> error.</li>
+</ul>
+<wa-callout id="example-4" class="spec-up-notice spec-up-notice--example" variant="neutral" appearance="filled-outlined"><div class="spec-up-notice-heading"><a class="notice-link" href="#example-4">EXAMPLE</a></div><p>Passing the files directly, resolving version 2:</p>
+<div class="spec-up-code-block-wrapper"><pre class="language-json spec-up-code-block"><code class="language-json" id="spec-up-code-copy-target-6"><span class="token punctuation">{</span>
+  <span class="token property">"did"</span><span class="token operator">:</span> <span class="token string">"did:vh:QmfGEUAcMpzo25kF2Rhn8L5FAXysfGnkzjwdKoNPi615XQ"</span><span class="token punctuation">,</span>
+  <span class="token property">"resolutionOptions"</span><span class="token operator">:</span> <span class="token punctuation">{</span>
+    <span class="token property">"didLog"</span><span class="token operator">:</span> <span class="token string">"{\"versionId\":\"1-Qm...\",...}\n{\"versionId\":\"2-Qm...\",...}\n"</span><span class="token punctuation">,</span>
+    <span class="token property">"didWitness"</span><span class="token operator">:</span> <span class="token punctuation">[</span> <span class="token punctuation">{</span> <span class="token property">"versionId"</span><span class="token operator">:</span> <span class="token string">"2-Qm..."</span><span class="token punctuation">,</span> <span class="token property">"proof"</span><span class="token operator">:</span> <span class="token punctuation">[</span> ... <span class="token punctuation">]</span> <span class="token punctuation">}</span> <span class="token punctuation">]</span><span class="token punctuation">,</span>
+    <span class="token property">"versionNumber"</span><span class="token operator">:</span> <span class="token number">2</span>
+  <span class="token punctuation">}</span>
+<span class="token punctuation">}</span>
+</code></pre><wa-copy-button class="spec-up-code-copy-button" from="spec-up-code-copy-target-6" copy-label="Copy" success-label="Copied" error-label="Copy failed"></wa-copy-button></div>
+<p>Passing the files by reference to a web location, and checking the log against
+two of the DID’s listed <a class="term-reference" href="#term:watchers">watchers</a>:</p>
+<div class="spec-up-code-block-wrapper"><pre class="language-json spec-up-code-block"><code class="language-json" id="spec-up-code-copy-target-7"><span class="token punctuation">{</span>
+  <span class="token property">"did"</span><span class="token operator">:</span> <span class="token string">"did:vh:QmfGEUAcMpzo25kF2Rhn8L5FAXysfGnkzjwdKoNPi615XQ"</span><span class="token punctuation">,</span>
+  <span class="token property">"resolutionOptions"</span><span class="token operator">:</span> <span class="token punctuation">{</span>
+    <span class="token property">"srcLog"</span><span class="token operator">:</span> <span class="token string">"https://example.com/dids/issuer/did.jsonl"</span><span class="token punctuation">,</span>
+    <span class="token property">"srcWitness"</span><span class="token operator">:</span> <span class="token string">"https://example.com/dids/issuer/did-witness.json"</span><span class="token punctuation">,</span>
+    <span class="token property">"checkWatchers"</span><span class="token operator">:</span> <span class="token number">2</span><span class="token punctuation">,</span>
+    <span class="token property">"minCopies"</span><span class="token operator">:</span> <span class="token number">2</span>
+  <span class="token punctuation">}</span>
+<span class="token punctuation">}</span>
+</code></pre><wa-copy-button class="spec-up-code-copy-button" from="spec-up-code-copy-target-7" copy-label="Copy" success-label="Copied" error-label="Copy failed"></wa-copy-button></div>
+</wa-callout>
+<h6 id="the-srclog-and-srcwitness-options"><span class="spec-up-heading-text">The <code>srcLog</code> and <code>srcWitness</code> Options</span><a class="toc-anchor" href="#the-srclog-and-srcwitness-options">§</a></h6>
+<p>Each of <code>srcLog</code> and <code>srcWitness</code> names a file, not a directory: the
+<a class="term-reference" href="#term:did-resolver">DID resolver</a> retrieves exactly the resource named. The file names
+<code>did.jsonl</code> and <code>did-witness.json</code> are therefore not required, and the two files
+need not be in the same place.</p>
+<p>Each value <strong>MUST</strong> be an absolute URL [<a class="spec-reference" href="#ref:RFC3986">RFC3986</a>], and its scheme determines
+the kind of reference:</p>
+<ul>
+<li><code>https</code>, or <code>http</code> with a loopback host: a <a href="#web-locations">web location</a>.</li>
+<li><code>file</code>: a <a href="#local-files">local file</a> [<a class="spec-reference" href="#ref:RFC8089">RFC8089</a>].</li>
+<li>Any other scheme: an <a href="#other-schemes">other scheme</a> reference, such as <code>ipns</code>.</li>
+</ul>
+<p>A value that is not an absolute URL, or that is not valid for its kind, <strong>MUST</strong>
+cause the <code>invalidOptions</code> error. If the <a class="term-reference" href="#term:did-log">DID Log</a> is not found at
+<code>srcLog</code>, the result is the <code>notFound</code> error.</p>
+<p>The <a class="term-reference" href="#term:did-resolver">DID resolver</a> retrieves the witness proofs file from <code>srcWitness</code>
+only if the active <a class="term-reference" href="#term:parameters">parameters</a> require <a class="term-reference" href="#term:witnesses">witnesses</a>, and <strong>MUST
+NOT</strong> treat an unneeded <code>srcWitness</code> as an error. When the file is needed but
+was not passed or not found, the <a class="term-reference" href="#term:did-resolver">DID resolver</a> proceeds as if it contained
+no proofs, as defined in <a path-0=".." path-1="next" path-2="#verifying-witness-proofs" href="../../next/#verifying-witness-proofs">Verifying Witness
+Proofs</a>.</p>
+<p>A reference is not authoritative, and says nothing about who controls the DID.
+<a class="term-reference" href="#term:did-resolvers">DID resolvers</a> and their clients <strong>MUST NOT</strong> treat a <code>srcLog</code> or
+<code>srcWitness</code> reference, or a <code>src</code> DID URL parameter, as evidence of an
+association between the DID and the owner of the location.</p>
+<h6 id="web-locations"><span class="spec-up-heading-text">Web Locations</span><a class="toc-anchor" href="#web-locations">§</a></h6>
+<p>A web location reference is the URL of a file on a web server, such as
+<code>https://example.com/dids/issuer/did.jsonl</code>. It is retrieved as defined in
+<a path-0=".." path-1="next" path-2="#retrieving-over-https" href="../../next/#retrieving-over-https">Retrieving over HTTPS</a>, with the following
+additional rules:</p>
+<ul>
+<li>The value <strong>MUST</strong> have a non-empty path and <strong>MUST NOT</strong> include a fragment.
+It <strong>MAY</strong> include a port and a query, such as a signed URL or a
+<a class="term-reference" href="#term:watcher">watcher</a> operation.</li>
+<li>For <code>https</code>, the host <strong>MUST</strong> be a domain name, not an IP address. An
+internationalised domain name <strong>MUST</strong> be converted to A-labels [<a class="spec-reference" href="#ref:RFC5891">RFC5891</a>]
+before retrieval.</li>
+<li>Each path segment, once percent-decoded, <strong>MUST NOT</strong> be <code>.</code> or <code>..</code>, and
+<strong>MUST NOT</strong> contain <code>/</code>, <code>\</code> or NUL.</li>
+<li>An <code>http</code> reference with a loopback host (<code>localhost</code>, <code>127.0.0.0/8</code> or
+<code>[::1]</code>) is a <em>loopback reference</em>, for development and testing. The rules of
+<a path-0=".." path-1="next" path-2="#retrieving-over-https" href="../../next/#retrieving-over-https">Retrieving over HTTPS</a> to use HTTPS and to
+reject loopback hosts do not apply to it. A <a class="term-reference" href="#term:did-resolver">DID resolver</a> that accepts
+requests from other systems <strong>MUST NOT</strong> retrieve from a loopback reference, and
+<strong>MUST</strong> return the <code>invalidOptions</code> error. An <code>http</code> reference with any other
+host <strong>MUST</strong> cause the <code>invalidOptions</code> error.</li>
+</ul>
+<h6 id="local-files"><span class="spec-up-heading-text">Local Files</span><a class="toc-anchor" href="#local-files">§</a></h6>
+<p>A local file reference is a <code>file:</code> URL [<a class="spec-reference" href="#ref:RFC8089">RFC8089</a>] naming a file on the
+system where the <a class="term-reference" href="#term:did-resolver">DID resolver</a> runs, for a <a class="term-reference" href="#term:did-resolver">DID resolver</a> used as a
+library or tool by a client on the same system, such as a wallet.</p>
+<ul>
+<li>It <strong>MUST</strong> have an absolute path, an empty host or the host <code>localhost</code>, and no
+query or fragment. Each path segment, once percent-decoded, <strong>MUST NOT</strong> be <code>.</code>
+or <code>..</code>, and <strong>MUST NOT</strong> contain <code>/</code>, <code>\</code> or NUL.</li>
+<li>A file that does not exist or cannot be read is treated as not found. Its
+content is treated exactly as if it had been passed directly.</li>
+<li>A <a class="term-reference" href="#term:did-resolver">DID resolver</a> that accepts requests from other systems <strong>MUST NOT</strong>
+read local files, and <strong>MUST</strong> return the <code>invalidOptions</code> error for a local
+file reference.</li>
+</ul>
+<h6 id="other-schemes"><span class="spec-up-heading-text">Other Schemes</span><a class="toc-anchor" href="#other-schemes">§</a></h6>
+<p>A <a class="term-reference" href="#term:did-resolver">DID resolver</a> <strong>MAY</strong> support references using other URL schemes that
+name a file, such as <code>ipns</code> or <code>ipfs</code>. Such a reference <strong>MUST NOT</strong> include a
+fragment, and the <a class="term-reference" href="#term:did-resolver">DID resolver</a> <strong>MUST</strong> retrieve the resource the URL
+names, without changing its path. A <a class="term-reference" href="#term:did-resolver">DID resolver</a> that does not support
+the scheme <strong>MUST</strong> return the <code>featureNotSupported</code> error. As VH Log requires,
+the <a class="term-reference" href="#term:did-resolver">DID resolver</a> <strong>MUST</strong> apply protections equivalent to those of
+<a path-0=".." path-1="next" path-2="#retrieving-over-https" href="../../next/#retrieving-over-https">Retrieving over HTTPS</a>, including to any
+gateway it uses.</p>
+<h5 id="resolution-algorithm"><span class="spec-up-heading-text">Resolution Algorithm</span><a class="toc-anchor" href="#resolution-algorithm">§</a></h5>
+<p>To resolve a <code>did:vh</code> DID, a <a class="term-reference" href="#term:did-resolver">DID resolver</a> <strong>MUST</strong> carry out <a path-0=".." path-1="next" path-2="#read-and-verify" href="../../next/#read-and-verify">Read and
+Verify</a>, with the following steps in place of its
+steps 1 and 2:</p>
+<ol>
+<li><strong>The DID.</strong> The <code>did</code> input <strong>MUST</strong> conform to the ABNF in
+<a href="#method-specific-identifier">Method-Specific Identifier</a>; if it does not,
+return the <code>invalidDid</code> error.</li>
+<li><strong>The options.</strong> Validate the <code>resolutionOptions</code> as defined in <a href="#didvh-resolution-options"><code>did:vh</code>
+Resolution Options</a>.</li>
+<li><strong>Getting the log.</strong> Use the <code>didLog</code> value, or retrieve the log from the
+<code>srcLog</code> reference. When the witness proofs file is needed, use the
+<code>didWitness</code> value, or retrieve the file from the <code>srcWitness</code> reference.</li>
+</ol>
+<p>In <a path-0=".." path-1="next" path-2="#processing-the-log" href="../../next/#processing-the-log">Processing the Log</a>, the <a class="term-reference" href="#term:scid">SCID</a> of the
+first entry <strong>MUST</strong> equal the <a class="term-reference" href="#term:scid">SCID</a> in the <code>did</code> input, and the <code>state</code> of
+every entry <strong>MUST</strong> meet the rules in <a href="#the-did-log">The DID Log</a>, including in
+every copy retrieved with <code>checkWatchers</code> or <code>extraWatchers</code>.</p>
+<p>The result is returned as defined in <a href="#did-resolution-metadata">DID Resolution
+Metadata</a>, with the <a class="term-reference" href="#term:diddoc">DIDDoc</a> of the selected
+version as the <code>didDocument</code>.</p>
+<h5 id="did-resolution-metadata"><span class="spec-up-heading-text">DID Resolution Metadata</span><a class="toc-anchor" href="#did-resolution-metadata">§</a></h5>
+<p>The items of the VH Log <a path-0=".." path-1="next" path-2="#read-result" href="../../next/#read-result">Read Result</a> that describe the
+log — <code>versionId</code>, <code>versionTime</code>, <code>created</code>, <code>updated</code>, <code>scid</code>, <code>deactivated</code>,
+<code>ttl</code>, <code>heartbeat</code>, <code>heartbeatDeadline</code>, <code>witness</code> and <code>watchers</code> — describe the DID, and <strong>SHOULD</strong> be
+returned in the DID Document Metadata:</p>
+<div class="spec-up-code-block-wrapper"><pre class="language-json spec-up-code-block"><code class="language-json" id="spec-up-code-copy-target-8"><span class="token punctuation">{</span>
+  <span class="token property">"versionId"</span><span class="token operator">:</span> <span class="token string">"1-QmRRaLXwc6BjBuBPosSupJwEQ8w9f3znP7yfbpGfwcnLr6"</span><span class="token punctuation">,</span>
+  <span class="token property">"versionTime"</span><span class="token operator">:</span> <span class="token string">"2026-01-23T04:12:36Z"</span><span class="token punctuation">,</span>
+  <span class="token property">"created"</span><span class="token operator">:</span> <span class="token string">"2026-01-23T04:12:36Z"</span><span class="token punctuation">,</span>
+  <span class="token property">"updated"</span><span class="token operator">:</span> <span class="token string">"2026-01-23T04:12:36Z"</span><span class="token punctuation">,</span>
+  <span class="token property">"scid"</span><span class="token operator">:</span> <span class="token string">"QmPEQVM1JPTyrvEgBcDXwjK4TeyLGSX1PxjgyeAisdWM1p"</span><span class="token punctuation">,</span>
+  <span class="token property">"deactivated"</span><span class="token operator">:</span> <span class="token boolean">false</span><span class="token punctuation">,</span>
+  <span class="token property">"ttl"</span><span class="token operator">:</span> <span class="token number">3600</span><span class="token punctuation">,</span>
+  <span class="token property">"witness"</span><span class="token operator">:</span> <span class="token punctuation">{</span> ... <span class="token punctuation">}</span><span class="token punctuation">,</span>
+  <span class="token property">"watchers"</span><span class="token operator">:</span> <span class="token punctuation">[</span> ... <span class="token punctuation">]</span>
+<span class="token punctuation">}</span>
+</code></pre><wa-copy-button class="spec-up-code-copy-button" from="spec-up-code-copy-target-8" copy-label="Copy" success-label="Copied" error-label="Copy failed"></wa-copy-button></div>
+<p>The items that describe the resolution — <code>copies</code>, <code>warnings</code>, and the
+<code>log</code> and <code>witnessProofs</code> items, named <code>didLog</code> and <code>didWitness</code> — are returned in
+the <code>didResolutionMetadata</code>. <code>didLog</code> is a <a class="term-reference" href="#term:json-lines">JSON Lines</a> string, and
+<code>didWitness</code> a JSON array, in the same form as the resolution options of the same
+names, so the files returned can be passed unchanged to a later resolution, to
+another party, or to a <a class="term-reference" href="#term:watcher">watcher</a>.</p>
+<p>When resolution fails, the <code>error</code> property of the <code>didResolutionMetadata</code>
+<strong>MUST</strong> be set to the error that corresponds to the VH Log <a path-0=".." path-1="next" path-2="#error-conditions" href="../../next/#error-conditions">error
+condition</a>, and <a class="term-reference" href="#term:did-resolvers">DID resolvers</a> <strong>SHOULD</strong>
+include “Problem Details” [<a class="spec-reference" href="#ref:RFC9457">RFC9457</a>] in a <code>problemDetails</code> property:</p>
+<table>
+<thead>
+<tr>
+<th>VH Log error condition</th>
+<th><code>did:vh</code> error</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>invalidLog</code></td>
+<td><code>invalidDid</code></td>
+<td>[<a class="spec-reference" href="#ref:DID-EXTENSION-RESOLUTION">DID-EXTENSION-RESOLUTION</a>]</td>
+</tr>
+<tr>
+<td><code>invalidOptions</code></td>
+<td><code>invalidOptions</code></td>
+<td>[<a class="spec-reference" href="#ref:DID-EXTENSION-RESOLUTION">DID-EXTENSION-RESOLUTION</a>]</td>
+</tr>
+<tr>
+<td><code>notFound</code></td>
+<td><code>notFound</code></td>
+<td>[<a class="spec-reference" href="#ref:DID-EXTENSION-RESOLUTION">DID-EXTENSION-RESOLUTION</a>]</td>
+</tr>
+<tr>
+<td><code>featureNotSupported</code></td>
+<td><code>featureNotSupported</code></td>
+<td>[<a class="spec-reference" href="#ref:DID-EXTENSION-RESOLUTION">DID-EXTENSION-RESOLUTION</a>]</td>
+</tr>
+<tr>
+<td><code>logForked</code></td>
+<td><code>logForked</code></td>
+<td><code>did:vh</code>, to be registered</td>
+</tr>
+<tr>
+<td><code>insufficientCopies</code></td>
+<td><code>insufficientCopies</code></td>
+<td><code>did:vh</code>, to be registered</td>
+</tr>
+</tbody>
+</table>
+<div class="spec-up-code-block-wrapper"><pre class="language-json spec-up-code-block"><code class="language-json" id="spec-up-code-copy-target-9"><span class="token property">"didResolutionMetadata"</span><span class="token operator">:</span> <span class="token punctuation">{</span>
+  <span class="token property">"error"</span><span class="token operator">:</span> <span class="token string">"invalidDid"</span><span class="token punctuation">,</span>
+  <span class="token property">"problemDetails"</span><span class="token operator">:</span> <span class="token punctuation">{</span>
+    <span class="token property">"type"</span><span class="token operator">:</span> <span class="token string">"https://w3id.org/security#INVALID_CONTROLLED_IDENTIFIER_DOCUMENT_ID"</span><span class="token punctuation">,</span>
+    <span class="token property">"title"</span><span class="token operator">:</span> <span class="token string">"The resolved DID is invalid."</span><span class="token punctuation">,</span>
+    <span class="token property">"detail"</span><span class="token operator">:</span> <span class="token string">"The SCID in state.id of entry 3 does not match the SCID of the DID."</span>
+  <span class="token punctuation">}</span>
+<span class="token punctuation">}</span>
+</code></pre><wa-copy-button class="spec-up-code-copy-button" from="spec-up-code-copy-target-9" copy-label="Copy" success-label="Copied" error-label="Copy failed"></wa-copy-button></div>
+<h5 id="reading-didvh-did-urls"><span class="spec-up-heading-text">Reading <code>did:vh</code> DID URLs</span><a class="toc-anchor" href="#reading-didvh-did-urls">§</a></h5>
+<p>The <code>src</code>, <code>versionId</code>, <code>versionTime</code> and <code>versionNumber</code> DID URL query
+parameters can be used with a <code>did:vh</code> DID. The other resolution options
+<strong>MUST NOT</strong> be used as DID URL query parameters.</p>
+<p>When a <code>did:vh</code> DID URL is dereferenced, the DID URL dereferencer (the client of
+the <a class="term-reference" href="#term:did-resolver">DID resolver</a>):</p>
+<ul>
+<li><strong>SHOULD</strong> pass a <code>versionId</code>, <code>versionTime</code> or <code>versionNumber</code> parameter as the
+resolution option of the same name.</li>
+<li><strong>MAY</strong> apply its own policy to a valid <code>src</code> value, such as using it only if it
+names a location the dereferencer trusts. If it uses the value, it derives the
+file URLs as defined below and passes them in <code>srcLog</code> and <code>srcWitness</code>, or
+retrieves the files itself and passes them in <code>didLog</code> and <code>didWitness</code>.</li>
+</ul>
+<p>The <code>src</code> parameter never changes which version is returned.</p>
+<h6 id="the-src-did-url-parameter"><span class="spec-up-heading-text">The <code>src</code> DID URL Parameter</span><a class="toc-anchor" href="#the-src-did-url-parameter">§</a></h6>
+<p>The <code>src</code> (“source”) DID URL parameter names the location where <code>did.jsonl</code> and,
+if <a class="term-reference" href="#term:witnesses">witnesses</a> are active, <code>did-witness.json</code> are published. It is
+equivalent to the <code>src</code> parameter of
+<a path-0="lf-toip.atlassian.net" path-1="wiki" path-2="spaces" path-3="HOME" path-4="pages" path-5="88572360" path-6="DID+SCID+Method+Specification" href="https://lf-toip.atlassian.net/wiki/spaces/HOME/pages/88572360/DID+SCID+Method+Specification"><code>did:scid</code></a>
+when its value is an <code>https</code> URL.</p>
+<ul>
+<li>It <strong>MUST</strong> be percent-encoded as a query parameter value [<a class="spec-reference" href="#ref:RFC3986">RFC3986</a>], and
+a DID URL <strong>MUST NOT</strong> include more than one. The dereferencer <strong>MUST</strong>
+percent-decode it once before validating it.</li>
+<li>Its value <strong>MUST</strong> be an absolute URL with no query or fragment, using the
+<code>https</code> scheme or another scheme with hierarchical paths (such as <code>ipns</code>). An
+<code>https</code> value <strong>MUST</strong> meet the requirements for an <code>https</code> <a href="#web-locations">web
+location</a>, except that its path <strong>MAY</strong> be empty.</li>
+<li>It <strong>MUST NOT</strong> be a <code>file:</code> URL or an <code>http</code> URL. A DID URL can come from an
+untrusted party, who could otherwise make a <a class="term-reference" href="#term:did-resolver">DID resolver</a> read local
+files or send requests on its own host.</li>
+<li>The dereferencer <strong>MUST</strong> return the <code>invalidDidUrl</code> error for a <code>src</code> value
+that does not meet these requirements.</li>
+</ul>
+<p>To derive the <code>srcLog</code> and <code>srcWitness</code> values, the dereferencer removes any
+trailing <code>/</code> from the <code>src</code> value, and appends <code>/did.jsonl</code> and
+<code>/did-witness.json</code>, respectively. No <code>/.well-known/</code> location is used.</p>
+<wa-callout id="example-5" class="spec-up-notice spec-up-notice--example" variant="neutral" appearance="filled-outlined"><div class="spec-up-notice-heading"><a class="notice-link" href="#example-5">EXAMPLE</a></div><p><code>https://example.com/dids/issuer</code> --&gt; <code>https://example.com/dids/issuer/did.jsonl</code></p>
+<p><code>ipns://k51qzi5uqu5d.../dids/issuer</code> --&gt; <code>ipns://k51qzi5uqu5d.../dids/issuer/did.jsonl</code></p>
+</wa-callout>
+<h4 id="update-rotate"><span class="spec-up-heading-text">Update (Rotate)</span><a class="toc-anchor" href="#update-rotate">§</a></h4>
+<p>A <code>did:vh</code> DID is updated as defined in <a path-0=".." path-1="next" path-2="#update" href="../../next/#update">Update</a>. The top-level
+<code>id</code> of the <a class="term-reference" href="#term:diddoc">DIDDoc</a> <strong>MUST</strong> remain <code>did:vh:&lt;SCID&gt;</code>. Publishing the update
+means making the updated <a class="term-reference" href="#term:did-log">DID Log</a> available through every
+<a class="term-reference" href="#term:did-log-source">DID Log source</a> where the <a class="term-reference" href="#term:did-controller">DID Controller</a> previously made the log
+available.</p>
+<h5 id="applying-peer-to-peer-updates"><span class="spec-up-heading-text">Applying Peer-to-Peer Updates</span><a class="toc-anchor" href="#applying-peer-to-peer-updates">§</a></h5>
+<p>When <a class="term-reference" href="#term:did-logs">DID Logs</a> are exchanged <a href="#peer-to-peer-exchange">peer-to-peer</a>, an
+update can carry only the new entries. A party that receives new entries for a
+<a class="term-reference" href="#term:did-log">DID Log</a> it holds <strong>MUST</strong> apply them as follows:</p>
+<ol>
+<li>Skip any received entry whose <code>versionId</code> is identical to that of an entry it
+already holds. If a received entry has the same version number as a held entry
+but a different <code>versionId</code>, the update is duplicitous and <strong>MUST</strong> be
+rejected.</li>
+<li>Append the remaining entries, in order, to a copy of the held
+<a class="term-reference" href="#term:did-log">DID Log</a>.</li>
+<li>Resolve the DID with that copy as <code>didLog</code>, the received witness proofs file
+(or, if none was received, the held one) as <code>didWitness</code>, and the <code>versionId</code>
+of the last appended entry as <code>versionId</code>.</li>
+<li>If resolution succeeds, replace the held files with those used in step 3.
+Otherwise, reject the update and keep the held files unchanged.</li>
+</ol>
+<p>A party <strong>SHOULD</strong> keep a rejected update as evidence of duplicity. Because each
+<a class="term-reference" href="#term:entry-hash">entry hash</a> covers the previous entry’s <code>versionId</code>, an appended entry
+verifies only if it continues from the last held entry, so no second copy of the
+log is needed.</p>
+<h4 id="deactivate-revoke"><span class="spec-up-heading-text">Deactivate (Revoke)</span><a class="toc-anchor" href="#deactivate-revoke">§</a></h4>
+<p>A <code>did:vh</code> DID is deactivated as defined in <a path-0=".." path-1="next" path-2="#deactivate" href="../../next/#deactivate">Deactivate</a>,
+or by a missed <a path-0=".." path-1="next" path-2="#heartbeat" href="../../next/#heartbeat">heartbeat</a>. As [<a class="spec-reference" href="#ref:DID-CORE">DID-CORE</a>] requires,
+once a DID is deactivated, a <a class="term-reference" href="#term:did-resolver">DID resolver</a> <strong>MUST NOT</strong> return the
+<a class="term-reference" href="#term:diddoc">DIDDoc</a> of the deactivating entry or of the last on-time entry, and
+<strong>MUST</strong> include <code>"deactivated": true</code> in the DID Document Metadata. An earlier
+version can still be resolved with the <code>versionId</code>, <code>versionTime</code> or
+<code>versionNumber</code> options, also with <code>"deactivated": true</code>.</p>
+<p>A <a class="term-reference" href="#term:did-controller">DID Controller</a> that wants the final <a class="term-reference" href="#term:diddoc">DIDDoc</a> to remain
+resolvable can instead set <code>nextKeyHashes</code> to <code>[]</code>, as described in VH Log.</p>
+<h3 id="sourcing-the-did-log"><span class="spec-up-heading-text">Sourcing the DID Log</span><a class="toc-anchor" href="#sourcing-the-did-log">§</a></h3>
+<p><em>This section is non-normative.</em></p>
+<p>Before calling <code>resolve</code>, a client <em>sources</em> the <a class="term-reference" href="#term:did-log">DID Log</a>: it obtains the
+files and passes them in <code>didLog</code> and <code>didWitness</code>, or learns where they are
+stored and passes references in <code>srcLog</code> and <code>srcWitness</code>. Each place a client can
+source the log from is a <a class="term-reference" href="#term:did-log-source">DID Log source</a>. A log from any source is
+verified in exactly the same way.</p>
+<ul>
+<li><strong>Known in context.</strong> A protocol that carries a DID, such as a credential or
+presentation exchange, also carries the log or its location. An ecosystem
+operates a registry of its participants’ logs. The client kept the files from an
+earlier resolution, as returned with <code>includeDidLog</code>. Or the client received a
+DID URL with a <a href="#the-src-did-url-parameter"><code>src</code> parameter</a>.</li>
+<li><strong>From watchers.</strong> Because a <code>did:vh</code> DID is its <a class="term-reference" href="#term:scid">SCID</a>, a client that
+knows of a <a class="term-reference" href="#term:watcher">watcher</a> holding the DID can retrieve the log with <code>GET &lt;WATCHER URL&gt;/log?scid=&lt;SCID&gt;</code>, and the witness proofs file with <code>GET &lt;WATCHER URL&gt;/witness?scid=&lt;SCID&gt;</code> (<a path-0=".." path-1="next" path-2="#watcher-http-api-operations" href="../../next/#watcher-http-api-operations">Watcher HTTP API
+Operations</a>). It can pass the files
+directly, or pass the operation URLs as <code>srcLog</code> and <code>srcWitness</code>.</li>
+<li><span id="peer-to-peer-exchange"></span><strong>Peer-to-peer exchange.</strong> Two or more
+parties exchange their <a class="term-reference" href="#term:did-logs">DID Logs</a> directly, in the manner of <code>did:peer</code>
+[<a class="spec-reference" href="#ref:DID-PEER">DID-PEER</a>], keeping all the features of VH Log, including key rotation.
+The <a class="term-reference" href="#term:did-controller">DID Controller</a> first sends the complete log, and then either the
+complete log or just the new entries with each update, which the other parties
+apply as defined in <a href="#applying-peer-to-peer-updates">Applying Peer-to-Peer
+Updates</a>.</li>
+<li><strong>From a web location.</strong> A client that learns a web location where the log is
+published passes it by reference, or retrieves the files itself.</li>
+</ul>
+<p>A <a class="term-reference" href="#term:did-controller">DID Controller</a> can advertise where current copies are kept, using the
+<code>watchers</code> <a class="term-reference" href="#term:parameter">parameter</a>, and <code>alsoKnownAs</code> entries in the <a class="term-reference" href="#term:diddoc">DIDDoc</a>
+that are <code>did:vh</code> DID URLs with a <code>src</code> parameter:</p>
+<div class="spec-up-code-block-wrapper"><pre class="language-json spec-up-code-block"><code class="language-json" id="spec-up-code-copy-target-10"><span class="token property">"alsoKnownAs"</span><span class="token operator">:</span> <span class="token punctuation">[</span>
+  <span class="token string">"did:vh:QmfGEUAcMpzo25kF2Rhn8L5FAXysfGnkzjwdKoNPi615XQ?src=https://example.com/dids/issuer"</span>
+<span class="token punctuation">]</span>
+</code></pre><wa-copy-button class="spec-up-code-copy-button" from="spec-up-code-copy-target-10" copy-label="Copy" success-label="Copied" error-label="Copy failed"></wa-copy-button></div>
+<p>Both are available only after the DID has been resolved at least once, so they
+serve to check for newer entries rather than to source the log in the first place.</p>
+<h4 id="log-freshness-and-duplicity"><span class="spec-up-heading-text">Log Freshness and Duplicity</span><a class="toc-anchor" href="#log-freshness-and-duplicity">§</a></h4>
+<p>A <code>did:vh</code> <a class="term-reference" href="#term:did-log">DID Log</a> has no authoritative location, so a client cannot know
+from the log alone whether newer entries exist elsewhere (staleness), or whether
+the <a class="term-reference" href="#term:did-controller">DID Controller</a> has given different parties different extensions of
+the log (duplicity). A client that needs the current version sources the log from
+a source expected to be current, such as a <a class="term-reference" href="#term:watcher">watcher</a>, and can have the
+<a class="term-reference" href="#term:did-resolver">DID resolver</a> compare copies with the <code>checkWatchers</code>, <code>extraWatchers</code> and
+<code>minCopies</code> options, as defined in <a path-0=".." path-1="next" path-2="#comparing-copies-of-a-log" href="../../next/#comparing-copies-of-a-log">Comparing Copies of a
+Log</a>. <a class="term-reference" href="#term:did-controllers">DID Controllers</a> of DIDs that
+many parties rely on are encouraged to use <a class="term-reference" href="#term:witnesses">witnesses</a>, a <code>heartbeat</code> and
+<a class="term-reference" href="#term:watchers">watchers</a>, and relying parties to use <a class="term-reference" href="#term:watchers">watchers</a> they choose
+themselves.</p>
+<h3 id="watchers"><span class="spec-up-heading-text">Watchers</span><a class="toc-anchor" href="#watchers">§</a></h3>
+<p><code>did:vh</code> uses the <a class="term-reference" href="#term:watchers">watchers</a> of VH Log, and their <a path-0=".." path-1="next" path-2="#watcher-http-api-operations" href="../../next/#watcher-http-api-operations">HTTP API
+Operations</a>, with the following changes:</p>
+<ul>
+<li>The <code>POST /log</code> and <code>POST /witness</code> notifications name the DID with a <code>did</code>
+query parameter in place of <code>id</code>, as <code>did:webvh</code> does.</li>
+<li>A <code>POST &lt;WATCHER URL&gt;/log?did=&lt;DID URL&gt;</code> notification whose DID URL includes a
+<code>src</code> parameter prompts the <a class="term-reference" href="#term:watcher">watcher</a> to retrieve the files from the
+location <code>src</code> names, as defined in <a href="#the-src-did-url-parameter">The <code>src</code> DID URL
+Parameter</a>. Otherwise, the request body carries the
+complete <a class="term-reference" href="#term:did-log">DID Log</a>.</li>
+</ul>
+<h3 id="relationship-to-didscid"><span class="spec-up-heading-text">Relationship to <code>did:scid</code></span><a class="toc-anchor" href="#relationship-to-didscid">§</a></h3>
+<p>The proposed
+<a path-0="lf-toip.atlassian.net" path-1="wiki" path-2="spaces" path-3="HOME" path-4="pages" path-5="88572360" path-6="DID+SCID+Method+Specification" href="https://lf-toip.atlassian.net/wiki/spaces/HOME/pages/88572360/DID+SCID+Method+Specification"><code>did:scid</code></a>
+metamethod defines location-independent DIDs. Its <code>did:scid:vh</code> format is
+comparable to <code>did:vh</code>, which adopts its <code>src</code> DID URL query parameter. In <code>did:vh</code>
+the specification version is carried in the <code>method</code> <a class="term-reference" href="#term:parameter">parameter</a> rather
+than in the DID, and <code>src</code> carries only a URL. Because the DID string is part of
+the input to the <a class="term-reference" href="#term:scid">SCID</a>, a <code>did:vh</code>, a <code>did:scid:vh</code> and a <code>did:webvh</code> DID
+can never share a <a class="term-reference" href="#term:did-log">DID Log</a>.</p>
+<h2 id="security-and-privacy-considerations"><span class="spec-up-heading-text">Security and Privacy Considerations</span><a class="toc-anchor" href="#security-and-privacy-considerations">§</a></h2>
+<p><em>This section is non-normative.</em></p>
+<p>The <a path-0=".." path-1="next" path-2="#security-considerations" href="../../next/#security-considerations">security</a> and
+<a path-0=".." path-1="next" path-2="#privacy-considerations" href="../../next/#privacy-considerations">privacy</a> considerations of VH Log apply to
+<code>did:vh</code>. This section adds those that come from the DID being resolved with no
+authoritative location for its log.</p>
+<h3 id="no-authoritative-location"><span class="spec-up-heading-text">No Authoritative Location</span><a class="toc-anchor" href="#no-authoritative-location">§</a></h3>
+<p>A <code>did:webvh</code> resolver treats the DID’s web location as the authoritative place to
+find the current log. A <code>did:vh</code> DID has no such location. The integrity of any
+copy of the log is protected by the <a class="term-reference" href="#term:scid">SCID</a>, the hash chain and the proofs,
+so a <a class="term-reference" href="#term:did-resolver">DID resolver</a> can accept a log from any source, but it cannot know
+from the log alone whether the log is <em>complete</em>.</p>
+<ul>
+<li><strong>Withholding and truncation.</strong> A source, or the party presenting a DID,
+supplies an older copy of the log, for example from before a key rotation or
+deactivation. Clients that need the current version source the log from a
+source expected to be current, and can have the <a class="term-reference" href="#term:did-resolver">DID resolver</a> compare
+copies held by <a class="term-reference" href="#term:watchers">watchers</a>. A <code>heartbeat</code> limits how old a copy can be and
+still resolve.</li>
+<li><strong>Duplicity.</strong> A <a class="term-reference" href="#term:did-controller">DID Controller</a>, or an attacker with its keys, gives
+different parties different extensions of one log. Detecting this relies on
+comparing copies from several sources, which the <code>extraWatchers</code> option lets a
+client do with <a class="term-reference" href="#term:watchers">watchers</a> it chooses.</li>
+<li><strong>Compromised keys.</strong> In <code>did:webvh</code>, control of the web location is a second
+factor an attacker also needs. A <code>did:vh</code> log has no such location, so
+<a class="term-reference" href="#term:did-controllers">DID Controllers</a> of DIDs that many parties rely on are encouraged to use
+<a class="term-reference" href="#term:witnesses">witnesses</a>.</li>
+</ul>
+<h3 id="client-supplied-references"><span class="spec-up-heading-text">Client-Supplied References</span><a class="toc-anchor" href="#client-supplied-references">§</a></h3>
+<p>The <code>srcLog</code> and <code>srcWitness</code> options, a <code>src</code> DID URL parameter and
+<code>extraWatchers</code> URLs are untrusted input:</p>
+<ul>
+<li><strong>Server-side request forgery.</strong> <a class="term-reference" href="#term:did-resolvers">DID resolvers</a> apply <a path-0=".." path-1="next" path-2="#retrieving-over-https" href="../../next/#retrieving-over-https">Retrieving over
+HTTPS</a> to web locations, and equivalent
+protections to other schemes. Local file and loopback references are accepted
+only by a <a class="term-reference" href="#term:did-resolver">DID resolver</a> local to its client, and never from a DID URL.</li>
+<li><strong>Returning retrieved content.</strong> With <code>includeDidLog</code>, a <a class="term-reference" href="#term:did-resolver">DID resolver</a>
+returns only a log that has verified as the history of the DID being resolved,
+so the option cannot be used to read arbitrary resources.</li>
+<li><strong>Misleading association.</strong> The domain in a reference or <code>src</code> value says
+nothing about who controls the DID.</li>
+</ul>
+<h3 id="privacy"><span class="spec-up-heading-text">Privacy</span><a class="toc-anchor" href="#privacy">§</a></h3>
+<p>A <code>did:vh</code> DID contains no domain name, so it does not by itself link its
+controller to a domain owner, although <code>src</code> values, <code>alsoKnownAs</code> entries and
+service endpoints can reintroduce such a link. Sourcing a log need not involve the
+<a class="term-reference" href="#term:did-controller">DID Controller</a> at all, which helps avoid “phone home” surveillance: a
+holder can pass the issuer’s <a class="term-reference" href="#term:did-log">DID Log</a> with a credential, and a verifier can
+prefer a log passed by the holder, or one held from an earlier resolution and
+checked against <a class="term-reference" href="#term:watchers">watchers</a>. For peer-to-peer use, a <a class="term-reference" href="#term:did-controller">DID Controller</a>
+can create a separate DID for each relationship.</p>
+<h2 id="definitions"><span class="spec-up-heading-text">Definitions</span><a class="toc-anchor" href="#definitions">§</a></h2>
+<p>Terms defined in VH Log [<a class="spec-reference" href="#ref:VHLOG">VHLOG</a>] that are not listed here, such as
+<a class="term-reference" href="#term:scid">SCID</a>, <a class="term-reference" href="#term:witness">witness</a> and <a class="term-reference" href="#term:watcher">watcher</a>, have the meaning given there.</p>
+<dl>
+<dt><span id="term:did-controllers"><span id="term:did-controller">DID Controller</span></span></dt>
+<dd>The entity that controls (creates, updates and deactivates) a <code>did:vh</code> DID. It is
+the <a path-0=".." path-1="next" path-2="#term:log-controller" href="../../next/#term:log-controller">Log Controller</a> of the DID’s
+<a class="term-reference" href="#term:did-log">DID Log</a>.</dd>
+<dt><span id="term:did-logs"><span id="term:did-log">DID Log</span></span></dt>
+<dd>The VH Log <a path-0=".." path-1="next" path-2="#term:log" href="../../next/#term:log">log</a> whose <a class="term-reference" href="#term:state">state</a> objects are the
+versions of a DID’s <a class="term-reference" href="#term:diddoc">DIDDoc</a>.</dd>
+<dt><span id="term:did-log-sources"><span id="term:did-log-source">DID Log source</span></span></dt>
+<dd>A place from which a client can source a <a class="term-reference" href="#term:did-log">DID Log</a>: the log itself, or a
+reference to where it is stored. See <a href="#sourcing-the-did-log">Sourcing the DID Log</a>.</dd>
+<dt><span id="term:did-resolvers"><span id="term:did-resolver">DID resolver</span></span></dt>
+<dd>Software that implements the DID Resolution <code>resolve</code> function
+[<a class="spec-reference" href="#ref:DID-RESOLUTION">DID-RESOLUTION</a>] for <code>did:vh</code> DIDs. It is the <a path-0=".." path-1="next" path-2="#term:log-verifier" href="../../next/#term:log-verifier">Log
+Verifier</a> of the <a class="term-reference" href="#term:did-log">DID Log</a>.</dd>
+<dt><span id="term:diddocs"><span id="term:diddoc">DIDDoc</span></span></dt>
+<dd>A DID Document as defined in [<a class="spec-reference" href="#ref:DID-CORE">DID-CORE</a>]. In <code>did:vh</code>, the
+<a class="term-reference" href="#term:state">state</a> object of each version of the <a class="term-reference" href="#term:did-log">DID Log</a>.</dd>
+<dt><span id="term:extensions"><span id="term:extension">extension</span></span></dt>
+<dd>A specification that builds on VH Log, as defined in <a path-0=".." path-1="next" path-2="#vh-log-extensions" href="../../next/#vh-log-extensions">VH Log
+Extensions</a>. This document is one.</dd>
+<dt><span id="term:scids"><span id="term:scid">SCID</span></span></dt>
+<dd>The self-certifying identifier of a <a class="term-reference" href="#term:did-log">DID Log</a>, as defined in VH Log
+[<a class="spec-reference" href="#ref:VHLOG">VHLOG</a>]. The method-specific identifier of a <code>did:vh</code> DID.</dd>
+<dt><span id="term:state">state</span></dt>
+<dd>The versioned object of a VH Log log. In <code>did:vh</code>, the <a class="term-reference" href="#term:diddoc">DIDDoc</a>.</dd>
+<dt><span id="term:watchers"><span id="term:watcher">watcher</span></span></dt>
+<dd>As defined in VH Log [<a class="spec-reference" href="#ref:VHLOG">VHLOG</a>]: a service that retrieves, verifies, archives
+and re-serves logs, indexed by <a class="term-reference" href="#term:scid">SCID</a>. For <code>did:vh</code>, also a primary
+<a class="term-reference" href="#term:did-log-source">DID Log source</a>.</dd>
+<dt><span id="term:witnesses"><span id="term:witness">witness</span></span></dt>
+<dd>As defined in VH Log [<a class="spec-reference" href="#ref:VHLOG">VHLOG</a>]: a party that approves each entry of a log
+before it is published.</dd>
+<dt><span id="term:entry-hashes"><span id="term:entry-hash">entry hash</span></span></dt>
+<dd>The hash of a <a class="term-reference" href="#term:log-entry">log entry</a>, as defined in VH Log [<a class="spec-reference" href="#ref:VHLOG">VHLOG</a>]. It covers
+the <code>versionId</code> of the previous entry, chaining the entries together.</dd>
+<dt><span id="term:json-lines">JSON Lines</span></dt>
+<dd>The format of a VH Log log file, with one JSON object on each line, as defined in
+<a path-0=".." path-1="next" path-2="#log-file-format" href="../../next/#log-file-format">Log File Format</a>.</dd>
+<dt><span id="term:log-entries"><span id="term:log-entry">log entry</span></span></dt>
+<dd>One version of a <a class="term-reference" href="#term:did-log">DID Log</a>: a line of the log file, as defined in <a path-0=".." path-1="next" path-2="#the-vh-log-file" href="../../next/#the-vh-log-file">The VH
+Log File</a>.</dd>
+<dt><span id="term:parameter"><span id="term:parameters">parameters</span></span></dt>
+<dd>The <code>parameters</code> object of a <a class="term-reference" href="#term:log-entry">log entry</a>, as defined in <a path-0=".." path-1="next" path-2="#vh-log-parameters" href="../../next/#vh-log-parameters">VH Log
+Parameters</a>.</dd>
+<dt><span id="term:data-integrity">Data Integrity</span></dt>
+<dd><a path-0="www.w3.org" path-1="TR" path-2="vc-data-integrity" path-3="" href="https://www.w3.org/TR/vc-data-integrity/">W3C Data Integrity</a>, the proof format
+of VH Log.</dd>
+</dl>
+<h2 id="references"><span class="spec-up-heading-text">References</span><a class="toc-anchor" href="#references">§</a></h2>
+<p>
+</p><dl class="reference-list">
+      <dt id="ref:DID-CORE">DID-CORE</dt>
+      <dd>
+        <cite><a href="https://www.w3.org/TR/did-core/">Decentralized Identifiers (DIDs) v1.0</a></cite>.
+        Manu Sporny; Amy Guy; Markus Sabadello; Drummond Reed; 2022-07-19. <span class="reference-status">Status: REC</span>.
+      </dd>
+    
+      <dt id="ref:DID-EXTENSION-RESOLUTION">DID-EXTENSION-RESOLUTION</dt>
+      <dd>
+        <cite><a href="https://www.w3.org/TR/did-extensions-resolution/">DID Resolution Extensions</a></cite>.
+        Markus Sabadello; n.d.. <span class="reference-status">Status: W3C Group Note</span>.
+      </dd>
+    
+      <dt id="ref:DID-PEER">DID-PEER</dt>
+      <dd>
+        <cite><a href="https://identity.foundation/peer-did-method-spec/">Peer DID Method Specification</a></cite>.
+        Daniel Hardman; n.d.. <span class="reference-status">Status: DIF Specification</span>.
+      </dd>
+    
+      <dt id="ref:DID-RESOLUTION">DID-RESOLUTION</dt>
+      <dd>
+        <cite><a href="https://www.w3.org/TR/did-resolution/">Decentralized Identifier Resolution (DID Resolution) v0.3</a></cite>.
+        Markus Sabadello; Dmitri Zagidulin; 2025-03-01. <span class="reference-status">Status: W3C Working Draft</span>.
+      </dd>
+    
+      <dt id="ref:DIDWEBVH">DIDWEBVH</dt>
+      <dd>
+        <cite><a href="https://identity.foundation/didwebvh/next/">The did:webvh DID Method (Editors Draft)</a></cite>.
+        Stephen Curran; John Jordan; Andrew Whitehead; Brian Richter; Michel Sahli; Martina Kolpondinos; Dmitri Zagidulin; n.d.. <span class="reference-status">Status: Editors Draft</span>.
+      </dd>
+    
+      <dt id="ref:RFC2119">RFC2119</dt>
+      <dd>
+        <cite><a href="https://www.rfc-editor.org/rfc/rfc2119">Key words for use in RFCs to Indicate Requirement Levels</a></cite>.
+        S. Bradner; 1997-03. <span class="reference-status">Status: Best Current Practice</span>.
+      </dd>
+    
+      <dt id="ref:RFC3986">RFC3986</dt>
+      <dd>
+        <cite><a href="https://www.rfc-editor.org/rfc/rfc3986">Uniform Resource Identifier (URI): Generic Syntax</a></cite>.
+        T. Berners-Lee; R. Fielding; L. Masinter; 2005-01. <span class="reference-status">Status: Internet Standard</span>.
+      </dd>
+    
+      <dt id="ref:RFC5234">RFC5234</dt>
+      <dd>
+        <cite><a href="https://www.rfc-editor.org/rfc/rfc5234">Augmented BNF for Syntax Specifications: ABNF</a></cite>.
+        D. Crocker, Ed.; P. Overell; 2008-01. <span class="reference-status">Status: Internet Standard</span>.
+      </dd>
+    
+      <dt id="ref:RFC5891">RFC5891</dt>
+      <dd>
+        <cite><a href="https://www.rfc-editor.org/rfc/rfc5891">Internationalized Domain Names in Applications (IDNA): Protocol</a></cite>.
+        J. Klensin; 2010-08. <span class="reference-status">Status: Proposed Standard</span>.
+      </dd>
+    
+      <dt id="ref:RFC8089">RFC8089</dt>
+      <dd>
+        <cite><a href="https://www.rfc-editor.org/rfc/rfc8089">The "file" URI Scheme</a></cite>.
+        M. Kerwin; 2017-02. <span class="reference-status">Status: Proposed Standard</span>.
+      </dd>
+    
+      <dt id="ref:RFC8174">RFC8174</dt>
+      <dd>
+        <cite><a href="https://www.rfc-editor.org/rfc/rfc8174">Ambiguity of Uppercase vs Lowercase in RFC 2119 Key Words</a></cite>.
+        B. Leiba; 2017-05. <span class="reference-status">Status: Best Current Practice</span>.
+      </dd>
+    
+      <dt id="ref:RFC9457">RFC9457</dt>
+      <dd>
+        <cite><a href="https://www.rfc-editor.org/rfc/rfc9457">Problem Details for HTTP APIs</a></cite>.
+        M. Nottingham; E. Wilde; S. Dalal; 2023-07. <span class="reference-status">Status: Proposed Standard</span>.
+      </dd>
+    
+      <dt id="ref:VHLOG">VHLOG</dt>
+      <dd>
+        <cite><a href="https://identity.foundation/vhlog/">VH Log -- Verifiable History Log</a></cite>.
+        Stephen Curran; n.d.. <span class="reference-status">Status: Editors Draft</span>.
+      </dd>
+    
+</dl>
+<p></p>
+<h2 id="didvh-example-changelog"><span class="spec-up-heading-text"><code>did:vh</code> Example Changelog</span><a class="toc-anchor" href="#didvh-example-changelog">§</a></h2>
+<ul>
+<li>Version 1.0 (Example)
+<ul>
+<li>Defines <code>did:vh</code> v1.0 as an <a class="term-reference" href="#term:extension">extension</a> of VH Log v0.1, deferring to VH
+Log for the log mechanism. It is equivalent to the <a path-0="identity.foundation" path-1="didvh" path-2="" href="https://identity.foundation/didvh/">standalone <code>did:vh</code>
+specification</a> draft v1.0, including its
+post-quantum proofs, <code>heartbeat</code> and optional <code>state</code>.</li>
+</ul>
+</li>
+</ul>
+
+            </article>
+          </main>
+        </wa-page>
+
+        
+      <wa-drawer id="repo_issues_drawer" class="spec-up-issues-drawer" label="GitHub Issues" placement="end" light-dismiss>
+        <div class="spec-up-issues-search-row">
+          <wa-input id="repo_issue_search" type="search" placeholder="Search open issues" autocomplete="off" spellcheck="false" size="small">
+            <wa-icon library="spec-up" slot="start" name="search" label="Search GitHub issues"></wa-icon>
+            <span slot="end" class="spec-up-issues-search-end">
+              <span id="repo_issue_search_spinner" class="spec-up-issues-search-spinner" hidden aria-hidden="true">
+                <wa-spinner></wa-spinner>
+              </span>
+              <button id="repo_issue_search_clear" type="button" aria-label="Clear issue search" disabled>Clear</button>
+            </span>
+          </wa-input>
+        </div>
+        <div class="spec-up-issues-panel-wrap">
+          <div id="repo_issue_panel_loading" class="spec-up-issues-panel-loading" aria-hidden="true">
+            <wa-spinner></wa-spinner>
+            <p class="spec-up-issues-panel-empty-msg" hidden>No issues found in this repo</p>
+          </div>
+          <div id="repo_issue_panel" class="spec-up-issues-panel">
+            <p id="repo_issue_status"></p>
+            <ul id="repo_issue_list" class="spec-up-issue-list"></ul>
+            <div id="repo_issue_load_more" class="spec-up-issues-loading" hidden>
+              <wa-spinner></wa-spinner>
+              <span>Loading more issues…</span>
+            </div>
+          </div>
+        </div>
+      </wa-drawer>
+    
+
+        
+        <template id="spec_up_config">{&quot;title&quot;:&quot;did:vh on VH Log (Example Extension)&quot;,&quot;spec_directory&quot;:&quot;./examples/didvh/spec&quot;,&quot;markdown_paths&quot;:[&quot;header.md&quot;,&quot;abstract.md&quot;,&quot;specification.md&quot;,&quot;security_and_privacy.md&quot;,&quot;definitions.md&quot;,&quot;references.md&quot;,&quot;version.md&quot;],&quot;source&quot;:{&quot;host&quot;:&quot;github&quot;,&quot;account&quot;:&quot;decentralized-identity&quot;,&quot;repo&quot;:&quot;vhlog&quot;},&quot;output_path&quot;:&quot;./examples/didvh&quot;,&quot;spec_refs&quot;:[{&quot;vhlog&quot;:{&quot;href&quot;:&quot;https://identity.foundation/vhlog/&quot;,&quot;title&quot;:&quot;VH Log -- Verifiable History Log&quot;,&quot;rawDate&quot;:&quot;n.d.&quot;,&quot;authors&quot;:[&quot;Stephen Curran&quot;],&quot;status&quot;:&quot;Editors Draft&quot;}},{&quot;didvh&quot;:{&quot;href&quot;:&quot;https://identity.foundation/didvh/&quot;,&quot;title&quot;:&quot;The did:vh DID Method&quot;,&quot;rawDate&quot;:&quot;n.d.&quot;,&quot;authors&quot;:[&quot;Stephen Curran&quot;],&quot;status&quot;:&quot;Editors Draft&quot;}},{&quot;didwebvh&quot;:{&quot;href&quot;:&quot;https://identity.foundation/didwebvh/next/&quot;,&quot;title&quot;:&quot;The did:webvh DID Method (Editors Draft)&quot;,&quot;rawDate&quot;:&quot;n.d.&quot;,&quot;authors&quot;:[&quot;Stephen Curran&quot;,&quot;John Jordan&quot;,&quot;Andrew Whitehead&quot;,&quot;Brian Richter&quot;,&quot;Michel Sahli&quot;,&quot;Martina Kolpondinos&quot;,&quot;Dmitri Zagidulin&quot;],&quot;status&quot;:&quot;Editors Draft&quot;}},{&quot;DID-PEER&quot;:{&quot;href&quot;:&quot;https://identity.foundation/peer-did-method-spec/&quot;,&quot;title&quot;:&quot;Peer DID Method Specification&quot;,&quot;rawDate&quot;:&quot;n.d.&quot;,&quot;authors&quot;:[&quot;Daniel Hardman&quot;],&quot;status&quot;:&quot;DIF Specification&quot;}},{&quot;DID-RESOLUTION&quot;:{&quot;href&quot;:&quot;https://www.w3.org/TR/did-resolution/&quot;,&quot;title&quot;:&quot;Decentralized Identifier Resolution (DID Resolution) v0.3&quot;,&quot;rawDate&quot;:&quot;2025-03-01&quot;,&quot;authors&quot;:[&quot;Markus Sabadello&quot;,&quot;Dmitri Zagidulin&quot;],&quot;status&quot;:&quot;W3C Working Draft&quot;}},{&quot;DID-EXTENSION-RESOLUTION&quot;:{&quot;href&quot;:&quot;https://www.w3.org/TR/did-extensions-resolution/&quot;,&quot;title&quot;:&quot;DID Resolution Extensions&quot;,&quot;rawDate&quot;:&quot;n.d.&quot;,&quot;authors&quot;:[&quot;Markus Sabadello&quot;],&quot;status&quot;:&quot;W3C Group Note&quot;}}]}</template>
+        <script src="assets/compiled/body.js"></script>
+      </body>
+    </html>
+  

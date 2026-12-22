@@ -1,0 +1,324 @@
+{
+  "plugins": [
+    "./spec-refs.mjs"
+  ],
+  "specs": [
+    {
+      "title": "VH Log -- Verifiable History Log (Editors Draft)",
+      "spec_directory": "./spec",
+      "markdown_paths": [
+        "header.md",
+        "abstract.md",
+        "overview.md",
+        "specification.md",
+        "security_and_privacy.md",
+        "definitions.md",
+        "references.md",
+        "version.md"
+      ],
+      "source": {
+        "host": "github",
+        "account": "decentralized-identity",
+        "repo": "vhlog"
+      },
+      "output_path": "./next",
+      "spec_refs": [
+        {
+          "multiformats": {
+            "href": "https://datatracker.ietf.org/doc/draft-multiformats-multibase/08/",
+            "title": "Multiformats",
+            "rawDate": "2024-02-21",
+            "authors": [
+              "Juan Benet",
+              "Manu Sporny"
+            ],
+            "status": "Internet Draft"
+          }
+        },
+        {
+          "di-eddsa-v1.0": {
+            "href": "https://www.w3.org/TR/vc-di-eddsa",
+            "title": "Data Integrity EdDSA Cryptosuites v1.0",
+            "rawDate": "2024-12-08",
+            "authors": [
+              "Dave Longley",
+              "Manu Sporny"
+            ],
+            "status": "W3C Technical Recommendation"
+          }
+        },
+        {
+          "di-quantum-resistant": {
+            "href": "https://w3c.github.io/vc-di-quantum-resistant/",
+            "title": "Quantum-Resistant Cryptosuites v1.0",
+            "rawDate": "2026-12-07",
+            "authors": [
+              "Greg Bernstein",
+              "Manu Sporny"
+            ],
+            "status": "W3C Editor's Draft"
+          }
+        },
+        {
+          "fips-204": {
+            "href": "https://doi.org/10.6028/NIST.FIPS.204",
+            "title": "Module-Lattice-Based Digital Signature Standard (FIPS 204)",
+            "rawDate": "2024-08-13",
+            "authors": [
+              "National Institute of Standards and Technology"
+            ],
+            "status": "Federal Information Processing Standard"
+          }
+        },
+        {
+          "draft-msporny-base58-03": {
+            "href": "https://datatracker.ietf.org/doc/html/draft-msporny-base58-03",
+            "title": "The Base58 Encoding Scheme",
+            "rawDate": "2021-03-31",
+            "authors": [
+              "S. Nakamoto",
+              "Manu Sporny"
+            ],
+            "status": "Internet Draft"
+          }
+        },
+        {
+          "ISO8601": {
+            "href": "https://www.iso.org/iso-8601-date-and-time-format.html",
+            "title": "ISO 8601 Date and time format",
+            "rawDate": "2019-02-01",
+            "authors": [
+              "International Organization for Standardization"
+            ],
+            "status": "International Standard"
+          }
+        }
+      ]
+    },
+    {
+      "title": "did:vh on VH Log (Example Extension)",
+      "spec_directory": "./examples/didvh/spec",
+      "markdown_paths": [
+        "header.md",
+        "abstract.md",
+        "specification.md",
+        "security_and_privacy.md",
+        "definitions.md",
+        "references.md",
+        "version.md"
+      ],
+      "source": {
+        "host": "github",
+        "account": "decentralized-identity",
+        "repo": "vhlog"
+      },
+      "output_path": "./examples/didvh",
+      "spec_refs": [
+        {
+          "vhlog": {
+            "href": "https://identity.foundation/vhlog/",
+            "title": "VH Log -- Verifiable History Log",
+            "rawDate": "n.d.",
+            "authors": [
+              "Stephen Curran"
+            ],
+            "status": "Editors Draft"
+          }
+        },
+        {
+          "didvh": {
+            "href": "https://identity.foundation/didvh/",
+            "title": "The did:vh DID Method",
+            "rawDate": "n.d.",
+            "authors": [
+              "Stephen Curran"
+            ],
+            "status": "Editors Draft"
+          }
+        },
+        {
+          "didwebvh": {
+            "href": "https://identity.foundation/didwebvh/next/",
+            "title": "The did:webvh DID Method (Editors Draft)",
+            "rawDate": "n.d.",
+            "authors": [
+              "Stephen Curran",
+              "John Jordan",
+              "Andrew Whitehead",
+              "Brian Richter",
+              "Michel Sahli",
+              "Martina Kolpondinos",
+              "Dmitri Zagidulin"
+            ],
+            "status": "Editors Draft"
+          }
+        },
+        {
+          "DID-PEER": {
+            "href": "https://identity.foundation/peer-did-method-spec/",
+            "title": "Peer DID Method Specification",
+            "rawDate": "n.d.",
+            "authors": [
+              "Daniel Hardman"
+            ],
+            "status": "DIF Specification"
+          }
+        },
+        {
+          "DID-RESOLUTION": {
+            "href": "https://www.w3.org/TR/did-resolution/",
+            "title": "Decentralized Identifier Resolution (DID Resolution) v0.3",
+            "rawDate": "2025-03-01",
+            "authors": [
+              "Markus Sabadello",
+              "Dmitri Zagidulin"
+            ],
+            "status": "W3C Working Draft"
+          }
+        },
+        {
+          "DID-EXTENSION-RESOLUTION": {
+            "href": "https://www.w3.org/TR/did-extensions-resolution/",
+            "title": "DID Resolution Extensions",
+            "rawDate": "n.d.",
+            "authors": [
+              "Markus Sabadello"
+            ],
+            "status": "W3C Group Note"
+          }
+        }
+      ]
+    },
+    {
+      "title": "whois-vh -- Verifiable History for /whois (Example Extension)",
+      "spec_directory": "./examples/whois-vh/spec",
+      "markdown_paths": [
+        "header.md",
+        "abstract.md",
+        "specification.md",
+        "security_and_privacy.md",
+        "definitions.md",
+        "references.md",
+        "version.md"
+      ],
+      "source": {
+        "host": "github",
+        "account": "decentralized-identity",
+        "repo": "vhlog"
+      },
+      "output_path": "./examples/whois-vh",
+      "spec_refs": [
+        {
+          "vhlog": {
+            "href": "https://identity.foundation/vhlog/",
+            "title": "VH Log -- Verifiable History Log",
+            "rawDate": "n.d.",
+            "authors": [
+              "Stephen Curran"
+            ],
+            "status": "Editors Draft"
+          }
+        },
+        {
+          "didwebvh": {
+            "href": "https://identity.foundation/didwebvh/next/",
+            "title": "The did:webvh DID Method (Editors Draft)",
+            "rawDate": "n.d.",
+            "authors": [
+              "Stephen Curran",
+              "John Jordan",
+              "Andrew Whitehead",
+              "Brian Richter",
+              "Michel Sahli",
+              "Martina Kolpondinos",
+              "Dmitri Zagidulin"
+            ],
+            "status": "Editors Draft"
+          }
+        },
+        {
+          "VC-DATA-MODEL-2.0": {
+            "href": "https://www.w3.org/TR/vc-data-model-2.0/",
+            "title": "Verifiable Credentials Data Model v2.0",
+            "rawDate": "2025-05-15",
+            "authors": [
+              "Manu Sporny",
+              "Ted Thibodeau Jr",
+              "Ivan Herman",
+              "Gabe Cohen",
+              "Michael B. Jones"
+            ],
+            "status": "W3C Recommendation"
+          }
+        },
+        {
+          "DID-RESOLUTION": {
+            "href": "https://www.w3.org/TR/did-resolution/",
+            "title": "Decentralized Identifier Resolution (DID Resolution) v0.3",
+            "rawDate": "2025-03-01",
+            "authors": [
+              "Markus Sabadello",
+              "Dmitri Zagidulin"
+            ],
+            "status": "W3C Working Draft"
+          }
+        },
+        {
+          "DID-EXTENSION-RESOLUTION": {
+            "href": "https://www.w3.org/TR/did-extensions-resolution/",
+            "title": "DID Resolution Extensions",
+            "rawDate": "n.d.",
+            "authors": [
+              "Markus Sabadello"
+            ],
+            "status": "W3C Group Note"
+          }
+        }
+      ]
+    },
+    {
+      "title": "doc-vh -- Verifiable History of a Document (Example Extension)",
+      "spec_directory": "./examples/doc-vh/spec",
+      "markdown_paths": [
+        "header.md",
+        "abstract.md",
+        "specification.md",
+        "security_and_privacy.md",
+        "definitions.md",
+        "references.md",
+        "version.md"
+      ],
+      "source": {
+        "host": "github",
+        "account": "decentralized-identity",
+        "repo": "vhlog"
+      },
+      "output_path": "./examples/doc-vh",
+      "spec_refs": [
+        {
+          "vhlog": {
+            "href": "https://identity.foundation/vhlog/",
+            "title": "VH Log -- Verifiable History Log",
+            "rawDate": "n.d.",
+            "authors": [
+              "Stephen Curran"
+            ],
+            "status": "Editors Draft"
+          }
+        },
+        {
+          "multiformats": {
+            "href": "https://datatracker.ietf.org/doc/draft-multiformats-multibase/08/",
+            "title": "Multiformats",
+            "rawDate": "2024-02-21",
+            "authors": [
+              "Juan Benet",
+              "Manu Sporny"
+            ],
+            "status": "Internet Draft"
+          }
+        }
+      ]
+    }
+  ]
+}
